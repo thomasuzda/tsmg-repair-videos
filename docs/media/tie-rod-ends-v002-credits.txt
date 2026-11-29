@@ -1,0 +1,34 @@
+TIE ROD ENDS — v002 customer teaching REVIEW DRAFT
+960×540, 30 fps, local Metal/Eevee, 4 samples. Draft only.
+
+Vehicle credit:
+2025 Toyota Camry XV80 Hybrid by DdiazDesign
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Licensed CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adapted detailed red vehicle and installed steering exterior from the preserved project source. No endorsement is implied. This derivative review draft follows the source license; noncommercial, attribution and share-alike terms apply.
+
+Original teaching additions and qualification:
+A separately authored, enlarged GENERIC tie-rod-end section demonstrates retained ball/stud articulation and ONE finite local bearing-liner wear pocket. The front half is analytically opened for viewing, including the intact rear-half boot; the viewing cut is not a second fault. Shaped housing/steering-arm eye, continuous stud, secured nut, machined shoulder, thread details, pressed closure and intact flexible boot remain supported. This is not a donor OEM-internals reconstruction or a service/repair walkthrough.
+The same rod command drives both examples. A finite kinematic play operator illustrates clearance take-up at reversal. The small top-down wheel-response diagram and enlarged clearance are qualitative, not measured loaded steering simulation, real clearance values, time delays, guaranteed wheel-angle lag or engineering certification. Normal articulation is rotation about a retained ball center, distinct from translational free play. Symptoms have other causes and vary by vehicle.
+No rack leak, boot failure, loose fastener, detachment, diagnosis or driving promise is depicted.
+
+Primary fact sources (accessed 2026-11-29):
+MOOG, What’s Inside a Socket-Style Chassis Part?
+https://www.moogparts.com/parts-matter/Whats-Inside-a-Socket-Style-Part.html
+MOOG, Problem Solver Bulletin 216001, specific Ford/Lincoln outer-end bearing wear example (general mechanism only; no dimensions or application adopted):
+https://www.moogparts.com/content/dam/marketing/North-America/moog/pdf/problemsolver/english/MOOG_PS_Bulletin_216001_ES800781_ES800782_EN.pdf
+MOOG, steering-link relationships, alignment/tire wear and multiple possible steering causes:
+https://www.moogparts.com/parts-matter/car-alignment.html
+Mercedes-Benz XENTRY LI46.35-P-071461: possible outer-joint wear and knocking (model-specific evidence only; no repair procedure adopted):
+https://static.nhtsa.gov/odi/tsbs/2020/MC-10178730-9999.pdf
+Detailed claim/source boundaries are saved in sources/claim-source-map.json.
+
+Visual reference requirement:
+Compared actual published A/C Condenser v001 and Brake v014 encoded stills and short motion before the revised full render. References remain unchanged. New joint uses smooth curved metals, controlled reflections, shaped supports, seals and fasteners at540p; no automatic high-resolution render.
+
+Narration:
+One full preferred James take, ElevenLabs eleven-v4 via fal, stability0.65, similarity0.75, English; picture reviewed/locked before generation. Original request, receipt, audio and character timings accompany the editable folder. Final mix48kHz stereo, words preserved at natural tempo. No independent human hearing or OEM certification is claimed.
+
+Editable:
+Open ../Tie-Rod-Ends-v002-EDITABLE.blend. Keep the WHOLE project folder for relative //frames/. Native animated3D/baked30fps poses, flexible boot keys, complete picture timeline, packed James mix/source images, and matching embedded build/film/render/overlay scripts are retained. Main alone verifies/publishes this draft. Oldv001 remains HOLD untouched.

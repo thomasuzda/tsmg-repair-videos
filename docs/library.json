@@ -1139,6 +1139,28 @@
       "review_status": "Awaiting review",
       "caption_free": true,
       "take_label": "First take"
+    },
+    {
+      "id": "tie-rod-ends",
+      "topic": "Tie Rod Ends",
+      "title": "Tie Rod Ends",
+      "version": "v002",
+      "category": "Steering",
+      "description": "How tie rod ends transfer steering motion while allowing joint movement, and how wear can create free play. Detailed generic ball-and-socket comparison; possible steering, noise and tire-wear symptoms have other causes.",
+      "note": "Review draft \u00b7 Awaiting review. Complete 540p preview with the approved car opening and smooth fades. Explains operation and possible faults without repair instructions; not a polished final.",
+      "duration": 68,
+      "file": "media/tie-rod-ends-v002-review-draft.mp4",
+      "poster": "media/tie-rod-ends-v002.jpg",
+      "captions": null,
+      "credits": "media/tie-rod-ends-v002-credits.txt",
+      "bytes": 6673289,
+      "sha256": "134ee78e99578d87ed53bd727fe10ef2237f52016f2c70d2fe4058eefb828795",
+      "fps": "30/1",
+      "stage": "review_draft",
+      "resolution": "540p",
+      "review_status": "Awaiting review",
+      "caption_free": true,
+      "take_label": "First take"
     }
   ],
   "topics": [
@@ -1609,8 +1631,8 @@
       "id": "17-04",
       "name": "Tie Rod Ends",
       "category": "Steering",
-      "video_id": null,
-      "status": "To build"
+      "video_id": "tie-rod-ends",
+      "status": "Review draft saved"
     },
     {
       "id": "18-01",
