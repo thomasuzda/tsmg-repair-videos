@@ -1073,6 +1073,28 @@
       "review_status": "Awaiting review",
       "caption_free": true,
       "take_label": "First take"
+    },
+    {
+      "id": "ac-condenser",
+      "topic": "A/C Condenser",
+      "title": "A/C Condenser",
+      "version": "v001",
+      "category": "Heating and A/C",
+      "description": "How the A/C condenser releases refrigerant heat into outside air, and how blocked fin airflow can weaken cooling. Generic enlarged passage and matched airflow comparison; possible symptoms have other causes.",
+      "note": "Review draft \u00b7 Awaiting review. Complete 540p preview with the approved car opening and smooth fades. Explains operation and possible faults without repair instructions; not a polished final.",
+      "duration": 64,
+      "file": "media/ac-condenser-v001-review-draft.mp4",
+      "poster": "media/ac-condenser-v001.jpg",
+      "captions": null,
+      "credits": "media/ac-condenser-v001-credits.txt",
+      "bytes": 5860132,
+      "sha256": "f010cf75ed259a2c6444697a8773a7b168e4b8d6934548ec308a88534a491c4f",
+      "fps": "30/1",
+      "stage": "review_draft",
+      "resolution": "540p",
+      "review_status": "Awaiting review",
+      "caption_free": true,
+      "take_label": "First take"
     }
   ],
   "topics": [
@@ -1473,8 +1495,8 @@
       "id": "13-02",
       "name": "A/C Condenser",
       "category": "Heating and A/C",
-      "video_id": null,
-      "status": "To build"
+      "video_id": "ac-condenser",
+      "status": "Review draft saved"
     },
     {
       "id": "13-03",

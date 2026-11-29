@@ -1,0 +1,27 @@
+A/C CONDENSER — v001 customer teaching review draft
+
+Vehicle artwork: 2025 Toyota Camry XV80 Hybrid by Ddiaz Design (DdiazDesign).
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adaptation: detailed original red car and actual physical condenser tubes, folded fins, brazed headers, mounting tabs/bolts, drier line/ferrules, radiator and fans retained from AC-System-Explainer-v022.blend. New camera, in-place white studio reveals, fitted exterior tube/header bridges and separate generic enlarged analytical tube-fin comparison with ONE upstream debris mat. Adapted artwork shared under CC BY-NC-SA 4.0. No endorsement or commercial clearance claimed.
+
+Native inspection: 43 exterior tube solids, seven continuous folded fin groups, two headers and real mount/line objects are in the source. Discovery inventory was checked against actual evaluated native geometry. Small exterior tube/header gaps were bridged in this derivative with overlapping brazed fillets; original geometry/source are preserved. Source tubes are exterior solids, not evidence of an open internal passage or Toyota hidden pass arrangement. The teaching section is a separately authored generic continuous unpartitioned passage, with front wall and front half of upper wall analytically omitted for viewing. Rear tube wall, lower wall and rear upper wall remain continuous; external fins contact the tubes and side supports. No invented OEM internals, disassembly or service demonstration.
+
+Red-to-purple markers symbolize refrigerant and qualitative heat rejection/condensation as part of a complete A/C cycle. Outside air is separate and travels through fin gaps, never into the refrigerant channel. Orange arrows signify heat energy, not escaping refrigerant or colored smoke. The condenser is a refrigerant component, separate from the engine-coolant radiator behind it. Historical source object names containing coolant do not identify the fluid in this refrigerant circuit.
+
+Matched comparison: the same local geometry, refrigerant feed, ambient airflow supply and fan command; only external fin-face debris changes. Blocked airflow lanes approach and divert upstream; remaining open lanes continue. Fewer heat cues illustrate reduced heat rejection qualitatively. Fan command is held constant, not actual resulting airflow. Fan/ram airflow arrangements and control responses vary by vehicle. No second fan failure, compressor stop or leak. No exact pressure, temperature, phase fraction, charge reduction, thermal performance ratio, CFD or guarantee of complete phase change is claimed. Weak cabin cooling has other possible causes and is not a diagnosis. No cleaning, recharge, replacement, test procedure, interval, price, driving promise or shop-step instruction.
+
+Primary manufacturer references checked 2026-11-28:
+DENSO — Condensers: heat is released to outside air through condenser tubes/fins; cooling/condensing refrigerant within the A/C cycle.
+https://www.denso-am.eu/products/ac-engine-cooling/condensers
+DENSO — Subcool condensers: dirt obstructing airflow reduces cooling capacity. No service interval or procedure from that source is adopted.
+https://www.denso-am.eu/news/deneur18_03_denso-subcool-condensers
+DENSO — A/C compressor troubleshooting: poor cooling has multiple potential causes and requires identifying the actual cause.
+https://www.densoautoparts.com/reference-ac-compressor-troubleshooting/
+
+Narration: ONE full authorized ElevenLabs James, EkK5I93UQWFDigLMpZcX, elevenlabs/tts/eleven-v4, stability0.65/similarity0.75, English, original mp3_44100_192 and timestamps cached. Picture reviewed and locked before narration. Full words at natural tempo, synchronized 48kHz stereo. No stale external A/C belt audio.
+
+Review draft: native960x540 at30fps, local Metal/Eevee4samples, no ray tracing/motion blur/cast shadows. Actual viewed still and consecutive normal1x native motion before full render. Every fresh sequential render child <=60 actual endpoint calls from startup. All endpoints at the same native time complete, followed by atomic fsynced PNG/index/evaluation-state/identity before advancing. No interpolated/frozen motion.
+
+QA scope: full audiovisual decode, encoded teaching-frame and thumbnail viewing, whole exact-SHA full-byte normal1x unmuted volume1 playback to END with actual frame/drop/seek/error/signal counters, and fresh complete editable reopen. No independent human audible audition, OEM or engineering certification claimed. Keep the whole editable folder.
