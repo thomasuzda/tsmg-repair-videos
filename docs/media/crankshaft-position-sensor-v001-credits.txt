@@ -1,0 +1,42 @@
+CRANKSHAFT POSITION SENSOR — v001 customer teaching review draft
+Topic 10-01 | 960x540 | 30fps | local Metal Eevee, 4 samples
+
+Vehicle source and attribution
+2025 Toyota Camry XV80 Hybrid by DdiazDesign
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Licensed CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adapted detailed red vehicle, retained enhanced engine and source crank sensor/protected branch/damper exterior context from the workspace canonical Sway derivative. No endorsement by the original artist or vehicle/sensor manufacturers. This adapted teaching draft is shared under the same CC BY-NC-SA 4.0 terms; attribution, noncommercial and share-alike conditions apply. Preserve this credit with the film and editable.
+
+Canonical retained source
+sway-bar-explainer-v001-first-take/Sway-Bar-v001-First-Take.blend
+147141422 bytes
+SHA256 8afbe415f27f68f636befe2be470f93c8111c9e8f00f2e2277451102b44b5c8b
+Original unchanged. New derivative only; no obsolete source/cache deletion.
+
+Adaptations
+New white-studio film, same-side car reveal and source-context approach, separate enlarged generic Hall pickup and ferromagnetic reference target, stationary supports and noncontact gap, computer/other input paths, one localized open signal conductor and loss of downstream crank information, eased car return. Native poses and cameras sampled at every actual 30fps time. All same-time endpoint fades are composed and atomically persisted with evaluated state and recipe identity before advancing. No motion interpolation or frozen moving mechanism.
+
+Model and teaching limits
+The source's named sensor, protected branch and damper identify external context only. Its actual OEM mount, hidden target topology, target location, airgap and sensor technology are not established. The separate supported Hall example is generic, slowed and enlarged: no exact Camry technology, tooth pattern, dimensions, voltages, pinout or engineering fit claim. The source car is a detailed visual context, not proof of a particular vehicle's crank-sensing architecture. Original glass/floor MIX shaders retained; source studio fixture omitted, validated alpha-over-white composition. Low-sample glazing noise is a review-draft limitation.
+
+Blue/green moving cues symbolize information; they are not glowing electrons, fluid or an electrical waveform. Only the selected signal path opens. Target rotation and sensing gap remain the same; pickup, supply/return paths, computer and other inputs are not simultaneously failed. The computer loses this selected rotation reference. Possible starting/running effects depend on the vehicle and fault, and these symptoms can have other causes. This is not a diagnosis, a repair/testing guide, a complete electrical circuit, a starter-drive explanation, a wheel-speed/ABS explanation, or a mechanical timing-drive simulation. Crank information alone is not claimed to identify a four-stroke cylinder compression phase.
+
+Primary educational references (read 2026-11-25)
+HELLA, Crankshaft sensor: speed/position, engine control signal, Hall/inductive designs, wiring breaks and possible symptoms.
+https://www.hella.com/techworld/us/technical/sensors-and-actuators/crankshaft-sensor/
+Bosch Motorsport, Speed Sensor Hall-Effect HA-M: ferromagnetic target changes magnetic field at Hall probe, integrated detection and noncontact airgap. Generic principle only, not product specifications adopted here.
+https://www.bosch-motorsport.com/products/sensors/speed/speed-sensor-hall-effect-ha-m/
+DENSO, Camshaft and crankshaft sensors: distinct crank/cam information roles and varied sensor designs.
+https://www.denso-am.eu/products/engine-management-systems/camshaft-crankshaft-sensors
+HELLA, Coolant temperature sensor: example of another engine-control input influencing fuel quantity and ignition timing.
+https://www.hella.com/techworld/us/technical/sensors-and-actuators/test-coolant-temperature-sensor/
+Claim map and qualifications retained in sources/claim-source-map.json. No manufacturer text, diagrams, tests or service procedures reproduced.
+
+Narration and review
+One authorized full ElevenLabs James Husky Storyteller take, voice EkK5I93UQWFDigLMpZcX, elevenlabs/tts/eleven-v4, stability .65, similarity .75, English, timestamps, mp3_44100_192. Complete useful picture reviewed and locked before generation. Script/request/receipt/original/timestamps retained. All spoken words preserved at original natural tempo; synchronized 48k stereo by paragraph placement only. No music, generated effects, scratch voice, paid visual generation or repeat paid tests.
+
+Native still/motion review, complete picture review, full final AV decode, actual encoded frame inspection, full-byte browser playback and fresh editable reopen are recorded in qa/. Browser unmuted playback/audio-analyser evidence is not an independent human audible audition or OEM/engineering certification. This remains a customer review draft.
+
+Editable
+Open Crankshaft-Position-Sensor-v001-EDITABLE.blend and keep the WHOLE folder for relative //frames/ dependencies. Film Timeline holds the exact complete picture and packed synchronized audio; Native 3D holds actual source context and new generic mechanism with baked poses. Embedded production source and qualification references preserve editability and the endpoint composition recipe.

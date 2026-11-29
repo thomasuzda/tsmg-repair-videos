@@ -1051,6 +1051,28 @@
       "review_status": "Awaiting review",
       "caption_free": true,
       "take_label": "First take"
+    },
+    {
+      "id": "crankshaft-position-sensor",
+      "topic": "Crankshaft Position Sensor",
+      "title": "Crankshaft Position Sensor",
+      "version": "v001",
+      "category": "Engine Management",
+      "description": "See how engine rotation becomes timing information, how the computer uses it with other inputs, and how a broken signal path can affect starting or running.",
+      "note": "Review draft \u00b7 Awaiting review. Complete 540p preview with the approved car opening and smooth fades. Explains operation and possible faults without repair instructions; not a polished final.",
+      "duration": 72,
+      "file": "media/crankshaft-position-sensor-v001-review-draft.mp4",
+      "poster": "media/crankshaft-position-sensor-v001.jpg",
+      "captions": null,
+      "credits": "media/crankshaft-position-sensor-v001-credits.txt",
+      "bytes": 8788605,
+      "sha256": "dc12bafbcc85d0b9f94d3dd5a83029d3f9f4f446e658c313b8c8a0f01c57bea4",
+      "fps": "30/1",
+      "stage": "review_draft",
+      "resolution": "540p",
+      "review_status": "Awaiting review",
+      "caption_free": true,
+      "take_label": "First take"
     }
   ],
   "topics": [
@@ -1332,8 +1354,8 @@
       "id": "10-01",
       "name": "Crankshaft Position Sensor",
       "category": "Engine Management",
-      "video_id": null,
-      "status": "To build"
+      "video_id": "crankshaft-position-sensor",
+      "status": "Review draft saved"
     },
     {
       "id": "10-02",
