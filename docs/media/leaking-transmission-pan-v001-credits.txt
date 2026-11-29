@@ -1,0 +1,32 @@
+LEAKING TRANSMISSION PAN — v001 customer teaching review draft
+Topic20-02 / video_id leaking-transmission-pan
+
+Vehicle artwork: 2025 Toyota Camry XV80 Hybrid by Ddiaz Design (DdiazDesign).
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+License: Creative Commons Attribution-NonCommercial-ShareAlike4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adaptation: retained detailed original red vehicle and installed transmission exterior from Sway-Bar-v001-First-Take.blend; new white-studio camera/reveals and separately authored generic enlarged pan/case/flange/gasket analytical section with a finite fluid reservoir and ONE local sealing loss. Adapted artwork shared under CC BY-NC-SA4.0. No endorsement or commercial clearance claimed.
+
+Native source inspection: actual evaluated automatic gearbox upper/lower casting, pan, gasket, seven pan fasteners, machined flanges and cooler provide installed spatial context. Small pan/gasket and gasket/lowercase gaps mean the source is appearance, not proof of fitted sealing contact, wetted passage or OEM internals. Source is unchanged. A Toyota Camry hybrid exterior does not establish conventional automatic-transmission architecture.
+
+New teaching geometry: separately authored GENERIC pan under a supported case. Pan walls meet the rim; gasket contacts opposed case/pan flanges; all clamping fasteners remain supported and unchanged. Fixed front analytical windows reveal the fluid reservoir while a narrow front-wall section stays beneath the illustrated leak. The intact version retains its fluid. ONE local gasket sealing loss creates a thin open joint path. Fluid wets continuously from the reservoir through this opening, around the flange edge, down its outside and into falling drops. It never passes through a metal wall. No case crack, loose bolt, cooler leak or second fault. This is not a pan-removal or repair demonstration.
+
+Matched normal-versus-leak comparison: same initial fluid level, reservoir and camera scale; only the gasket sealing patch changes. The local joint is wetted in this illustrative condition; real operating levels and designs vary. Pan reservoir is not portrayed as a pump-pressure chamber. Free surface is glossy amber, deep liquid is an opaque analytical cut face, and thin wetting/drop surfaces use transmissive highlights. Amber is illustrative, not a universal transmission fluid color. Four-sample Eevee fluid shading is a low-resolution draft limitation.
+
+The sealing gap is enlarged for visibility. Possible ongoing fluid-level loss is shown over compressed time. No flow rate, fluid volume, temperature, pressure, torque, universal pan-gasket construction, level/service method or exact donor dimensions are claimed. Low fluid can affect shifting/engagement and contribute to excessive friction/overheating, but these are possible consequences, not universal results. Those symptoms and wet areas have other potential causes. No diagnosis, driving advice, intervals, prices, repair promises, tool steps, filling/cleaning/removal procedure or tutorial.
+
+Primary manufacturer references checked 2026-11-28:
+ZF Aftermarket — Transmission Oil Check: fluid supports lubrication; inadequate level can affect operation and lead to excess friction/overheating. No service procedure from the source is adopted.
+https://aftermarket.zf.com/en/aftermarket-portal/knowledge-hub/transmission-oil-check/
+Ford2010 Fusion owner guide, page316 — Low fluid level: underfill can cause shift/engagement concerns and possible damage. A design-specific example, not a universal checking/filling method.
+https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/10fsnog2e.pdf
+BMW SI B24 04 12, February2016 — ZF Automatic Transmission Oil Leaks: pan gasket is one identified external seal leak source; other seals can leak too. Manufacturer bulletin hosted by NHTSA.
+https://static.nhtsa.gov/odi/tsbs/2016/MC-10151172-9999.pdf
+Jaguar Land Rover SSM74038, September2018 — Suspected sump pan oil leak: actual leak source must be identified. Manufacturer bulletin hosted by NHTSA.
+https://static.nhtsa.gov/odi/tsbs/2018/MC-10148518-9999.pdf
+
+Narration: ONE full preferred ElevenLabs James, voice EkK5I93UQWFDigLMpZcX, elevenlabs/tts/eleven-v4, stability0.65/similarity0.75, English/timestamps/mp3_44100_192. Complete picture reviewed and locked before request. Original recording, request/receipt and timestamps cached. All words preserved at original natural tempo and synchronized in48kHz stereo. No scratch voice, paid tests, repeat submissions or stale audio from other films.
+
+Review draft: native960x54030fps, localMetal/Eevee4samples, no raytracing/motion blur/cast shadows. Actual still and consecutive normal1x motion review before full render under one whole GPU lease. Every fresh sequential render child has at most60actual endpoint calls. Every native time completes all same-time endpoints followed by atomic fsynced PNG/index/evaluation-state/identity before advancing. No interpolation or frozen motion.
+
+QA: complete audiovisual decode, viewed actual encoded teaching frames/thumbnail, exact-SHA full-byte whole normal1x unmuted volume1 browser playback to END with honest callback/drop/seek/error/audio-signal telemetry, and fresh final native/editable reopen. Machine visual review; no independent human audible audition, OEM fit or engineering certification claimed. Keep the whole editable folder for relative frame sequence. Original source textures and matching full James mix are packed; exact build/film/render/diagrams are embedded.
