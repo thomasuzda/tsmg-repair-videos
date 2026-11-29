@@ -1117,6 +1117,28 @@
       "review_status": "Awaiting review",
       "caption_free": true,
       "take_label": "First take"
+    },
+    {
+      "id": "vacuum-leak",
+      "topic": "Vacuum Leak",
+      "title": "Vacuum Leak",
+      "version": "v001",
+      "category": "Engine Management",
+      "description": "How an intake vacuum leak admits extra air after airflow measurement, and how that can upset the fuel-air balance. Generic low-load gasoline example with a matched normal-versus-leak comparison; symptoms have other causes.",
+      "note": "Review draft \u00b7 Awaiting review. Complete 540p preview with the approved car opening and smooth fades. Explains operation and possible faults without repair instructions; not a polished final.",
+      "duration": 68,
+      "file": "media/vacuum-leak-v001-review-draft.mp4",
+      "poster": "media/vacuum-leak-v001.jpg",
+      "captions": null,
+      "credits": "media/vacuum-leak-v001-credits.txt",
+      "bytes": 6083928,
+      "sha256": "723fd05284d7df62ceada626e3766028f0990ee7d10640c55c5345ea0e8d290f",
+      "fps": "30/1",
+      "stage": "review_draft",
+      "resolution": "540p",
+      "review_status": "Awaiting review",
+      "caption_free": true,
+      "take_label": "First take"
     }
   ],
   "topics": [
@@ -1440,8 +1462,8 @@
       "id": "10-07",
       "name": "Vacuum Leak",
       "category": "Engine Management",
-      "video_id": null,
-      "status": "To build"
+      "video_id": "vacuum-leak",
+      "status": "Review draft saved"
     },
     {
       "id": "11-01",

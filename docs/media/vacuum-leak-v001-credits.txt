@@ -1,0 +1,34 @@
+VACUUM LEAK — v001 customer teaching review draft
+Original88 topic10-07 / video_id vacuum-leak
+
+Vehicle artwork: 2025 Toyota Camry XV80 Hybrid by Ddiaz Design (DdiazDesign).
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+License: Creative Commons Attribution-NonCommercial-ShareAlike4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adaptation: original detailed red donor vehicle and installed intake exterior from Sway-Bar-v001-First-Take.blend; white-studio camera/reveals and separately authored enlarged generic intake/throttle/non-brake branch section. Adapted artwork shared under CC BY-NC-SA4.0. No endorsement or commercial clearance claimed.
+
+Actual native inspection: airbox shell/lid/feet, formed intake elbow, electronic throttle exterior/shaft/motor cover, throttle neck and molded plenum/runners inspected. Exterior overlap and connection appearance are not proof of a hollow sealed air passage, fitted sensing element, hidden OEM design or actual pressure/control strategy. Ray intersections/capped meshes do not establish internal passage continuity. Source brake-booster hose/nipple is preserved as exterior context, and is NOT the illustrated fault. Source foot/support rays do not establish a credible installed airbox bracket contact, so that exterior is location context only; mounting is not taught or certified. Original source is unchanged.
+
+Separate teaching geometry is explicitly GENERIC: naturally aspirated gasoline, low-load partly throttled, air-mass-metered example. Fixed front analytical half-section reveals porous filter, airflow measurement, same partly open throttle and continuous intended inlet/manifold/engine-outlet route. Back/floor/roof/branch walls remain supported. The top roof has an actual branch aperture, branch walls meet it, and a fitted cap normally seals the non-brake branch. ONE local tear in that cap seal opens a continuous path from outside through the branch into the manifold. Blue metered airflow continues; amber extra air enters inward and bypasses measurement. No air passes through solid duct/cap/throttle surfaces. Filter is porous, not a blocked-filter fault. No MAF failure, injector fault, EGR fault, boost, brake-booster fault or second failure is introduced.
+
+Matched initial comparison: both versions have identical geometry, measurement and throttle position; only the local sealing patch changes. Actual camera perspective can make identical throttle plates look different from each side. Pressure in the selected low-load throttled example is below outside pressure, so air enters through an opening because of that pressure difference. This is not a universal condition across gasoline/diesel engines, boost, operating loads or control strategies. No numerical pressure, exact donor dimensions, actual CFD, fuel-trim readings, combustion simulation or leak-flow rate is claimed. Seal opening enlarged for clarity; air streaks are directional cues, not smoke or visible real air. Fixed analytical front cut exposes interior and is not a second operating leak.
+
+Extra unmetered air can upset intended fuel-air balance. Feedback control can compensate within limits; no universal limit is claimed. Rough/unstable idle, lean-related warning or starting/running effects are possible, not guaranteed results or proof of a leak. Symptoms have other causes. No diagnostic instructions, scan-tool/smoke-test demonstration, repair/removal/tool steps, prices, intervals, driving promises or shop procedure.
+
+Primary manufacturer references checked 2026-11-28/29:
+Bosch Mobility — Electronic throttle valve: throttle regulates air supply; fuel quantity must match inducted air.
+https://www.bosch-mobility.com/en/solutions/air-management/electronic-throttle-valve/
+Astemo Technical Information #007, updated2025-04-01, p1 — manifold-pressure sensing downstream of throttle; intake vacuum decreases as throttle opens under higher load. Basis for selected lower-load restricted-throttle regime; no MAP fault added.
+https://www.aftermarket.astemo.com/emea/it/techcare/assets/docs/SEN_MAP%20SENSOR-PRODUCT%20OVERVIEW_en_007_R1.pdf
+Subaru Service and Technical Support February2022 TechTIPS, p3 — air entering after MAF can cause lean mixture; intake seal leak/rough running example. Manufacturer bulletin hosted by NHTSA. Specific codes/conditions not generalized.
+https://static.nhtsa.gov/odi/tsbs/2022/MC-10209916-0001.pdf
+DENSO — DTC P0171 Returns After A/F Sensor Replacement,2022-10-25: leak behind air mass meter and ECU injector-duration response. This is a manufacturer case example, not donor identification or a universal code/response threshold.
+https://www.densoautoparts.com/reference-dtc-p0171-returns-after-af-sensor-replacement/
+MS Motorservice/Pierburg — Intake manifold pressure error at idle: intake leaks among possible causes; unstable idle and running complaints have alternative causes.
+https://www.ms-motorservice.com/int/en/technipedia/intake-manifold-pressure-error-at-idle-15
+
+Narration: ONE full preferred ElevenLabs James, voice EkK5I93UQWFDigLMpZcX, endpoint elevenlabs/tts/eleven-v4, stability0.65/similarity0.75, English/timestamps/mp3_44100_192. Complete picture reviewed and locked before request; original/request/receipt/timestamps cached. All spoken words preserved at original natural tempo, synchronized48kHz stereo. No scratch voice, paid tests, repeat submissions or stale audio from another film.
+
+Review draft: native960x54030fps, localMetal/Eevee4, no raytracing/motion blur/cast shadows. Viewed stills and consecutive normal1x motion before full render under one whole GPU lease. Each fresh sequential child <=60actual endpoint calls. Every native time completes ALL same-time endpoints then atomic fsynced final PNG/index/evaluation-state/identity before advancing. No interpolation or frozen motion.
+
+QA: complete AV decode, viewed actual encoded teaching frames/thumbnail, whole exact-SHA/full-byte normal1x unmuted volume1 browser playback to END with raw frame/callback/drop/seek/error/audio-signal telemetry, and fresh final native/editable reopen. Machine visual review; no independent human audible audition, OEM fit or engineering certification claimed. Keep the whole folder for relative frame sequence; source images and matching James mix packed; exact build/film/render/overlay embedded.
