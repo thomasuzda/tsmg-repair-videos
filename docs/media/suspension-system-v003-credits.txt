@@ -1,0 +1,43 @@
+Suspension System v003 — Brakes-standard 540p customer teaching review / Ready for approval, not approved yet
+TSMG customer teaching film. Native 960x540,30fps, Eevee4, white studio. No narration subtitles, bottom tags, embedded caption tracks or Credits UI.
+
+Vehicle artwork:2025 Toyota Camry XV80 Hybrid by Ddiaz Design (DdiazDesign).
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Creative Commons Attribution-NonCommercial-ShareAlike4.0 International:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adaptations retain the detailed source car, physical TSMG emblems, fitted cabin/glass and realistic suspension geometry. Generic front MacPherson teaching assembly adapted from the detailed installed Coil/Alignment/Sway source:lower arms, ball joints, knuckles, source round-wire springs/struts, fixed cradle, rack/tie rods, brake/hub/wheels and flexible leads. This film adds supported sealed stabilizer joints, bored mounting eyes, revised lead retention and coherent prescribed road/body motion. Adapted material shared under CC BY-NC-SA4.0. Source provided as-is, no endorsement. Commercial permission remains unresolved; no clearance claimed.
+
+Source identity and full editable project/relative frame sequence retained with this folder. Original donor films/native/audio/proofs remain unchanged. No generative replacement, frame interpolation, frozen moving states, mixed render engines or cloud render. All times evaluated explicitly; every in-place fade uses opaque/hidden native endpoints at the same actual frame and camera. Body clearance is a teaching reveal, not a service step. Full wheel/tire geometry stays opaque and mounted.
+
+Model scope:generic educational FRONT-strut architecture, not exact Toyota OEM CAD, validated vehicle dynamics or independent mechanical certification. The spring supports load; the damper controls oscillation; the lower arm/strut locate the wheel. The anti-roll bar responds to differential travel through mounted links and supported bushings. Actual attachment/seat/pivot constraints and road-contact geometry are checked, but prescribed slowed response is illustrative. One reduced-damping comparison uses the same bump/speed/camera as normal. Symptoms overlap other faults; no diagnosis, service procedure, safety guarantee, prices or shop promises. Detailed rear geometry is whole-car static context, not a separately simulated rear lesson.
+
+Primary manufacturer/component references:
+Toyota,2025 Camry manufacturer brochure — vehicle appearance:
+https://www.toyota.com/content/dam/toyota/brochures/pdf/2025/my25-camry-ebrochure.pdf
+Toyota design publication,front MacPherson arrangement (archived manufacturer document, generic architecture):
+https://toyotamanuals.gitlab.io/RM01J1E/htmlweb/rm01j1e/ncf/ncf193e/m_ch_0120.pdf
+Monroe,Shocks vs Struts — springs/load, damping, strut locating function and reduced-damping effects:
+https://www.monroe.com/technical-resources/shocks-101/shocks-vs-struts.html
+MOOG,Inside the Sway Bar Link — sealed socket/boot/stud construction:
+https://www.moogparts.com/en-ca/technologies/articles/inside-the-sway-bar-link.html
+MOOG,Suspension components — round-wire coil/control-arm/bushing construction:
+https://www.moogparts.com/parts/suspension.html
+US Navy manufacturer-independent primary training publication — stabilizer torsion/differential travel:
+https://media.defense.gov/2014/Jun/20/2002655912/-1/-1/1/140620-N-ZZ182-6554.pdf
+Source-specific claim/appearance mapping and cached reference identities accompany the project. Reference pictures inform review and are not inserted into the film.
+
+Review limits:internal actual encoded/native review is not human approval, independent human hearing, OEM verification or engineering certification. Complete exact-byte review and release records are stored in qa/owner-completion.json after actual delivery.
+
+V003 QUALITY REVISION — 2026-12-02
+Retains actual detailed source car/body and coherent front MacPherson suspension. Closer spring and inboard arm/knuckle views, extended linked unequal-side travel and grounded anti-roll callout improve visible teaching action. Detailed generic monotube analytical insert illustrates moving rod/piston, bored valve passages/clamped disc stacks, oil and floating gas separator. This separate qualified detail is not the donor's exact OEM strut interior. Oil/gas colors, flow markers and valve flex are illustrative; no CFD/engineering validation. Body/internals are teaching reveals, not physical service steps.
+
+Section geometry reused read-only from own kept Shockv005 native; source/candidate/recipe hashes and focused geometry/actual picture QA accompany this revision. The previously preserved source model family/materials and manufacturer appearance references still apply. Shared assembly views support shown parts; no blanket acceptance of every hidden/unseen object.
+Additional primary manufacturer mechanism reference:
+https://workshop.bilstein.com/en-us/shock-absorber-failure-analysis-approaches/
+Monotube working-piston valves resist compression/rebound flow. A floating separator keeps gas apart and accommodates entering rod volume. The section uses bore44mm/rod12mm and a separator movement ratio(6/22)^2; illustrative dimensions, not OEM specification.
+
+NARRATION: native Adam, ElevenLabs eleven-v4 through fal, full single necessary take request01a2354f-ecb5-77d1-b43b-9956cb90c806, stability0.65/similarity0.75, English. Exact existing v002 adopted60s mix reused; ZERO new paid voice generations. All152 normalized words and original decoded spoken samples preserved in order at natural tempo/pitch; only0.2s lead and0.6s quiet pause were added in v002. Original request/result/timestamps/MP3 and prior James provenance remain unchanged in earlier source folders.48kHz stereo. Final movie retains the exact v002 AAC elementary stream, no repeated lossy audio generation.
+
+Full current editable native includes real installed3D rig, generic analytical section, complete1800-picture/audio timeline and embedded recipes. Keep this entire folder and referenced original v002 audio source; delivery WAV is also packed in editable. Original v001/v002 sources/frozenQA/failed gates remain preserved separately. Focused final action correction replaces an already-settled39.1–43.5s hold with the same-time working generic hydraulic principle. All other native picture times remain identical; original full r02 pictures and correction evidence are preserved. The reminder illustrates where oil/valves provide resistance, not a modeled worn OEM valve or certain leak diagnosis. No cloud render or site publication by this owner. Main controls Ready-for-approval publication; internal QA is not human approval.
+
+FINAL REVEAL REPAIR r04: Removed only inherited hide_render animation channels in disposable native render processes so same-time opaque/hidden body and road endpoints remain distinct. Fresh body/road endpoints exactly match valid prior plates; opposite endpoints and per-time blend/evaluated states preserve the geometry/camera/transform animation. All332body/road fade times repaired; remaining1468times, including the working hydraulic reminder, use exact proved same-time source pictures. Prior failed complete r03 movie/native/full playback evidence remain preserved.
