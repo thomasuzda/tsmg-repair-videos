@@ -1,0 +1,32 @@
+Shock Absorber v006 — credits, sources and sharing
+
+Vehicle artwork: 2025 Toyota Camry XV80 Hybrid by Ddiaz Design.
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+TSMG adaptations: detailed generic installed mechanical anatomy, formed arms/cradle, rear separate shock and coil, physical TSMG badges, material/lighting refinements, mounted wheel/travel animation, generic monotube analytical geometry, source-derived camera, same-camera endpoint fades, labels, narration and edit. Actual Alignment-derived detailed body/chassis inherited through preserved Shockv005, not generated replacement footage. Generic detailed bored/shimmed/rod-volume analytical scene reused by exact native identity from own Suspensionv003, originally modeled in own Shock source, with fitted machined rod guide added. Neither whole Suspension film nor its narration is reused.
+
+Attribution and noncommercial/share-alike conditions must accompany shared copies. Commercial permission remains unresolved. This film grants no new commercial license. Original-v005-Credits.txt preserves all earlier attribution/provenance without relabeling its James narration.
+
+Current narrator: ElevenLabs native Adam through fal elevenlabs/tts/eleven-v4. One necessary full new take after useful picture lock, stability .65, similarity .75, English, mp3_44100_192, timestamps and normalization on. Exact request/result/original/audio timings remain in audio/. Old James takes remain separately attributed in old versions. No music or sound effects. Every spoken source sample retained once in order at natural tempo/pitch; only verified quiet pause placement/lead/tail silence and mix normalization used.
+
+Primary technical references, checked December2,2026 (paraphrased; no endorsement):
+Monroe — Shocks vs Struts.
+https://www.monroe.com/technical-resources/shocks-101/shocks-vs-struts.html
+Conventional shock controls motion; spring carries static load; hydraulic valved resistance acts in both directions.
+BILSTEIN Academy — Shock absorber failure analysis approaches.
+https://workshop.bilstein.com/en-us/shock-absorber-failure-analysis-approaches/
+Selected monotube example: oil either side of valved working piston, gas isolated behind floating separator, rod-entry volume accommodation. Other architectures and faults differ.
+Monroe — Weepage vs Leakage, shocks and struts.
+https://www.monroe.com/technical-resources/servicegrams/weepage-vs-leakage-shocks-struts.html
+Minimal oil film/weepage alone does not mean failed damping; significant wet runs are distinct. One qualified significant-seal-leak/loss-of-effective-damping case shown, not a universal leak response or diagnosis.
+Original assembly appearance sources/attribution remain in sources/Original-v005-Credits.txt. The current source hashes, claim mapping, useful-size family/placement review and limits are in sources/quality-gap-and-claims.json and qa/.
+
+Scope and limits: generic customer teaching model with detailed installed rear separate shock/spring architecture, not exact Toyota OEM CAD or identified OEM shock internals. Separate enlarged analytical section is explicitly generic; oil/gas colors and moving flow cues are qualitative; valve flex enlarged. Finite bores, alternating inlet/outlet shim paths, supported rod clamp/seals and separator rod-volume law are geometrically checked. Existing rear small-displacement endpoint-weighted teaching articulation is retained, not solved OEM multilink kinematics, CFD, engineering/load proof or calibrated vehicle dynamics. Matched bump/speed/view comparison illustrates prescribed effective vs reduced damping; healthy spring/mounts/tire retained. Body-fixed teaching view/road input and in-place body visibility are visual explanations, not service steps. Actual used visible assembly families reviewed at draft size; no blanket hidden-mesh realism, independent human hearing, human approval or independent mechanical certification. Other causes may produce similar symptoms.
+
+Delivery: native960x54030fps Eevee4/Metal; noRT/motionblur/castshadows. Editable contains actual native3D installed and generic DETAIL scenes plus complete1800-frame matching picture and packed Adam audio timeline. Keep the whole work folder for relative render-r06/frames dependencies. Smooth display-space fades/labels are reproduced by embedded renderer recipes and matching endpoint/state manifests. No captions/subtitle tracks/footer/credits UI or repair tutorial. Internal reviewed draft, Ready for approval / Not approved yet; Main alone handles publication.
+
+Focused v006 working-action corrections: original local bump-distance wheel-angle resets were bridged with the final fractional turn while the road is fully hidden, preserving matched bump speed/view and all damping/mount motion. Camera aim now follows a continuous C2 world target along the unchanged source dolly/lens, keeping the actual installed rear assembly within view through body reveal/return. Only diagnosed opposite rear foreground context and the isolated body-harness pigtail follow the body fade; actual target wholewheel, hydraulic hose, crimps/bodytab, mounts, spring, arms and compact support remain. Actual unchanged original-time outputs retain their source/index/state/hash identity; each changed time is fresh native and same-time endpoint composed. Prior candidates/failures remain separately preserved.
+
+Current native Adam request: 01a23704-285a-7cf0-9632-ea9c463fc65b. Submission key shock-absorber-v006-native-adam-20261202-one-take. Original exact MP3 and provider alignment retained; Python local CA-store download issue recovered through system curl TLS validation without regenerating audio. Public editable embeds only exact model output/recipe with private account-recovery receipt omitted; original raw response remains locally preserved.
