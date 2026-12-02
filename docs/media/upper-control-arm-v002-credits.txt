@@ -1,0 +1,32 @@
+Upper Control Arm v002 — complete narrated 540p review draft
+TSMG customer education. Generic double-wishbone/SLA derivative; not an OEM Toyota upper-arm layout, calibrated dynamics model, individual diagnosis, or human-approved final.
+
+Vehicle artwork: 2025 Toyota Camry XV80 Hybrid, Ddiaz Design (DdiazDesign).
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adaptation: TSMG fitted cabin/floor/seats/dashboard/steering/map display and generic upper/lower wishbone teaching architecture, upper/lower arms, pivot brackets, knuckle, lower-arm spring/damper and sectioned upper ball joint. Detailed donor wheels/brakes/hubs and steering context retained. Adapted vehicle artwork shared under CC BY-NC-SA 4.0; no source endorsement. Commercial permission remains unresolved, and no commercial clearance is claimed. Attribution is in metadata/this companion only.
+
+Narration: ElevenLabs native Adam; endpoint elevenlabs/tts/eleven-v4; ONE full take after complete useful-picture lock. Request 01a2361f-d554-73e2-b6af-6974eb985bef; submission key 27a76339-1c8c-49e0-ac2d-81892b2be683. Stability0.65, similarity0.75, English, mp3_44100_192, timestamps and text normalization on. Original MP3 SHA256 fade32e465b913f319f813c6f65cc628694025a0265c460bf804f840948e059c. Exact request/result/original/provider character timings are cached. The old v001 James take remains separate and unchanged; it is not relabeled. All decoded source samples are retained once at natural pitch/tempo in six quiet paragraph placements. The finite60s48kHz stereo PCM mix uses a -16LUFS/-2dB true-peak loudness target and latency-compensated limiter. Exact full postDSPPCM reference comparison passes; final AAC is compared with this adopted PCM, not raw preDSP audio. No paid tests/variants, music or SFX. Automated transcript/signal checks and active unmuted browser playback do not constitute independent human hearing.
+
+V002 changes: shaped generic forged upper-arm branch cross-sections, supported inner mount towers with finite bolt bores/access apertures, a fitted teaching section, sleeve thrust washers, and rubber with a fixed inner bond and moving outer bond. Small molding ribs are illustrative details rather than claimed OEM manufacturing geometry. Six generic material families receive restrained metal/rubber/liner separation. The complete car, donor surface shaders, glass and studio-floor MIX topology remain. The inner mounting context is shown in a closer view, followed by the outer joint and matched-input localized wear illustration. All rigid linkage motion channels and original source assets remain unchanged.
+
+Educational scope: the actual donor front MacPherson system has no upper control arm. This film deliberately illustrates a generic SLA architecture. Chassis inner pivots guide a rigid upper arm through healthy bonded rubber; an articulated ball joint connects its outer end to the supported knuckle/wheel. Lower arm, spring/damper and steering remain connected. Prescribed wheel movement and clearance are illustrative, without calibrated tire-road forces. ONE fault is enlarged upper-ball-joint radial play. No torn-boot, universal leakage, inevitable separation, repair/testing/pricing or shop promise is asserted. Possible clunks, steering changes and uneven tire wear have other causes; layouts and wear limits vary.
+
+Primary references:
+MOOG, All about ball joints:
+https://www.moogparts.com/parts-matter/all-about-ball-joints.html
+MOOG, Signs of a failing control arm:
+https://www.moogparts.com/parts-matter/Signs-of-a-Failing-Control-Arm.html
+MOOG technical bulletin, Troubleshooting vertical control arm bushing failure:
+https://www.moogparts.com/technical/bulletins/tech-tips/troubleshooting-vertical-control-arm-bushing-failure.html
+Only the general traditional rubber-to-housing/inner-sleeve bonding and flex principle is used; no vertical-product failure/life/service claims are transferred.
+Altair MotionView, Front SLA with two-piece lower arm:
+https://2025.help.altair.com/2025/hwdesktop/hwx/topics/motionview/front_sla_2pc_lca_r.htm
+Reference images inform construction and claim review, and are not inserted into the film.
+
+Production: local Metal/Eevee, 960x540, native 30fps, four samples, no raytracing/motion blur/cast shadows. Every changing native time is rendered; same-time endpoints are alpha-composited over white. No optical interpolation or frozen motion. Each fresh sequential child renders no more than 60 actual endpoints and atomically preserves PNG/index/evaluated state before advancing. The initial seven composed label-candidate pictures, their indices/evaluated states and frozen recipe are retained, along with the unchanged prior v001 sources and QA. Single overwritten endpoint scratch/temporary arrays are not source archives. Its durable seven-picture checkpoint released its lease for one cause-inspected render-label correction; the corrected whole producer holds through complete delivery. Actual visible processed-pixel endpoint differences, native motion gates, whole movie and final unmuted browser review are separately evidenced.
+
+Realism limits: useful-size component families and individual placements are reviewed; inventories do not certify every hidden or tiny surface. Threads are simplified, the studio contact shading is illustrative, and four-sample 540p is a review draft. No blanket all-object, manufacturing, load or client-ready certification.
+
+Editable: keep the entire upper-control-arm-explainer-v002-brakes-standard folder. The delivery .blend contains editable articulated native 3D with packed car textures and a full matching 1800-picture/audio timeline with resolving relative sibling assets and embedded source recipes. Direct 3D editing uses endpoint visibility; the full EDIT timeline preserves exact composed fades/translucency. Working native-r01 plus frozen render recipe and pose rows reproduces the production state. No subtitles, footer, caption track, credits interface or optional ZIP.
