@@ -1,0 +1,35 @@
+BRAKE PADS & BRAKE SYSTEM — v016 teaching-action revision
+Complete narrated540p review draft • 60seconds • 1800 actual native30fps poses
+Canonical topic02-04 / video_id brake-system
+
+Vehicle artwork: 2025 Toyota Camry XV80 Hybrid, DdiazDesign.
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Source license: Creative Commons Attribution-NonCommercial-ShareAlike4.0.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Commercial permission remains unresolved; this draft does not establish permission for commercial use. Preserve attribution and applicable share-alike terms for derivatives. Toyota artwork is a donor visual asset, not proof of application-specific hybrid brake internals.
+
+Derivative work: TSMG workspace. v016 adds narration-timed native piston/inner-pad motion followed by floating-caliper/outer-pad motion, meaningful rotor deceleration/contact/release, a same-view stuck-after-release comparison, and a correct normal comparison cycle. The reservoir shell/markings ghost together; native piston/seal/spring and connected pipe-pressure changes match the existing speech. Individually editable original pedal/vehicle/context, source-fitted conventional assisted tandem hydraulic mechanism, cast master housing and analytical section/ports/feed holes, fitted pedal connection, spring/seat recovery, caliper/pad/rotor apply-release and single illustrative sticking-caliper comparison. Approved original car-to-actual-pedal route preserved. Same-camera in-place endpoint fades, white-studio treatment and sparse grounded labels.
+
+Narration: Native Adam, matching the published A/C Compressor narrator, ElevenLabs eleven-v4 via fal. One newly authorized complete take for v016; no paid tests, scratch takes, music or SFX. Previous James source/mix/media remain preserved and inactive.
+Voice Adam; stability0.65 / similarity0.75; English, normalization on, mp3_44100_192, character timestamps.
+Request 01a23536-6d54-7010-a0ed-7aa99a3c5a0c.
+Submission key d1454fff-05c4-4bca-bdb8-92b325dff165.
+Original MP3 and timestamps retained. Every decoded source sample used once, in order at natural pitch/tempo. Only constant gain, PCM16 conversion and inserted inter-sentence silence; synchronized48kHz stereo. Final AAC is newly encoded from this exact Adam mix, with like-stage decoded fidelity checks.
+
+Production: Blender native editable3D, local Apple Metal, Eevee4samples, native960x54030. No frame interpolation, ray tracing, motion blur or cast shadows. Paired fade endpoints are rendered at the same actual native time before composition. The low-sample540p output is a review-cost choice, not a photoreal or engineering certificate. The VSE exact-picture movie, base native picture strips and packed audio are included in the complete editable. Keep the whole relative-media folder.
+
+Mechanism/fault sources checked as generic primary references:
+HELLA master cylinders — https://www.hella.com/techworld/us/passenger-car-parts/brake-systems/brake-master-cylinders/
+HELLA floating-caliper guide pins — https://www.hella.com/techworld/us/technical/brakes/floating-caliper-guide-pins/
+HELLA brake problems — https://www.hella.com/techworld/us/technical/brakes/diagnosing-brake-problems/
+ATE brake catalog — https://www.ate-brakes.com/media/1759/ate_svb15.pdf
+Brembo caliper components — https://www.bremboparts.com/europe/en/support/car/insights/repair-kits-for-brake-calipers-207813
+Brembo disc appearance — https://www.bremboparts.com/europe/en/products/prime/brake-discs
+Toyota visual brochure — https://www.toyota.com/content/dam/toyota/brochures/pdf/2025/my25-camry-ebrochure.pdf
+GKN sideshafts — https://www.gknautomotive.com/en/aftermarket/portfolio/sideshafts/
+ZF steering/chassis components — https://aftermarket.zf.com/en/aftermarket-portal/our-portfolio/passenger-cars/products/steering-chassis-parts/
+Manufacturer images are private reference/QA evidence, not film footage or endorsement. Existing A/Cv024/Condenser/Brake movies were craftsmanship/camera benchmarks, not a copied story.
+
+Scope/limits: Generic conventional hydraulic analytical internals and inherited illustrative1.5mm model running clearances, unchanged physical stroke/endpoints. View is enlarged and time-expanded action/heat tint/slowed rotor are qualitative; no donor-specific OEM dimensions/topology, pressure/CFD/load/heat/stopping-distance validation. Cyan pressure cues are qualitative. A sticking caliper is one possible cause of the described effects, not a diagnosis. No service/repair/testing instructions, prices or guarantees. No narration captions/subtitle tracks/SRT/bottom tags/CreditsUI.
+
+Realism review: See Brakes-v016-Realism-and-Action-Delta.json and Brakes-v016-Teaching-Action-Review.txt, which reference the immutable prior per-object ledger and coverage limits. Assembly/instance crops and actual encoded working views were reviewed, but full every-object/client-ready realism sign-off remains open, particularly tiny/occluded context and an original reservoir level-switch harness route. Unobserved objects are not accepted or classified unused by omission. Technical contact/topology checks are not visual approval. No independent human hearing, human design approval or OEM/engineering certification is claimed.
