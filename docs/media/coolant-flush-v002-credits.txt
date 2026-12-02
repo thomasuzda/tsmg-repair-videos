@@ -1,0 +1,39 @@
+COOLANT FLUSH v002 — Ready for approval / Not approved yet
+Internally reviewed native540p draft. Human approval and polished1080p generation have not been granted.
+
+Vehicle artwork: 2025 Toyota Camry XV80 Hybrid by Ddiaz Design (DdiazDesign).
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Creative Commons Attribution-NonCommercial-ShareAlike4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Retain attribution and noncommercial/share-alike conditions when sharing this adaptation. Commercial permission remains unresolved. This draft grants no additional commercial rights or manufacturer endorsement.
+
+Source lineage: unchanged Coolant-Flush-v001-Teaching-r03.blend and its detailed source-derived engine/car/cooling hardware; earlier Thermostat/Alignment/Cabin/Sway artwork and project-authored derivatives remain preserved. Canonical Sway native SHA256: 8afbe415f27f68f636befe2be470f93c8111c9e8f00f2e2277451102b44b5c8b. Original Coolant v001 James movie/editable/credits/thumbnail/voice/QA/failures, EVAP and all other films/sources were left unchanged.
+
+Changes in this revision: installed supported generic pump with native rotating curved-vane impeller, continuous shaft, bearing carrier and seal faces; coherently sectioned attached timing-cover family; hollow source-endpoint cooling hoses with coaxial supported clamp/spigot seats; real open radiator tank/header/tube passages; fitted analytical water-jacket section; separate enlarged shaped metal passage/buildup comparison; direct per-time camera aim, in-place complete car reveals, sparse tracked labels and active qualitative coolant/heat/air cues. Earlier candidates and cause-inspected recovery evidence remain in the workfolder. No whole endpoint passes, frozen/interpolated changing motion, optional polish rerenders or extra film production.
+
+Scope and limits: the exterior donor/hybrid artwork is not proof of Toyota/OEM cooling plumbing, dimensions, pump drive, internal jacket, inverter-loop layout or manufacturing tolerances. This is a generic conventional engine-cooling explanation. Analytical interiors, coolant colors, packet speeds, heat cues, protective layer and enlarged adherent deposit condition are qualitative teaching models; they are not CFD, measured flow/temperature/heat-transfer data, calibrated thermal or vehicle dynamics, unloaded engineering validation or a diagnosis on the viewer's car. New geometric lumen/seat/shaft/valve checks apply to the featured model and actual action states. Reviewing attached visible families and inventory does not certify every hidden object as client-ready. No independent mechanical certification or independent human hearing certification is claimed.
+
+One qualified age/protection/buildup condition is shown under the same illustrative circulation demand. The buildup remains present when the renewal principle is explained: coolant service is not depicted as guaranteed removal, a repair to corroded parts, or guaranteed cooling/fuel-economy restoration. Fluid specification and service timing depend on the vehicle manufacturer. No color diagnosis, universal interval, extra pump/thermostat/leak failure, shop promise, price, DIY drain/flush/fill/tool/handling sequence or service instructions are presented.
+
+Primary manufacturer references checked2026-12-02:
+
+Primary component manufacturer: Pump circulates engine coolant; upper/lower hoses connect the radiator and engine; coolant tubes and air exchange heat.
+https://go.gates.com/coolcounter.html
+
+Primary component manufacturer; printed pp4–5: Generic wax-element thermostat regulates small bypass and larger radiator circuits as temperature changes; linked bypass disk shown in manufacturer's section.
+https://mpulse.mahle.com/assets/Artikelbilder/Thermostate/EN_48_1803_Thermostat_Broschuere_EN_2024_WEB_Doppelseiten.pdf
+
+BASF Group sales company / manufacturer product explanation: BASF GLYSANTIN protective additives can degrade over time; coolant renewal intervals depend on the vehicle manufacturer's specifications.
+https://www.btc-europe.com/en/newsroom/article/what-car-owners-need-to-be-aware-of-when-it-comes-to-coolant
+
+Primary coolant manufacturer technical information: Corrosion-inhibitor formulation protects cooling-system materials and coolant passages against corrosion/deposits.
+https://promo.basf.com/campaign/tasa/fichas-tecnicas/Glysantin%C2%AE%20G30%C2%AE%20-%20Engine%20Coolant%20Concentrate%20-%20TI_09-2023.pdf
+
+Primary vehicle manufacturer; pp4,46–48,65: Heat transfer/corrosion protection roles; coolant additive strength and manufacturer-specific fluid and renewal requirements. This diesel example is not a specification for the exterior donor car.
+https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/1160l6d1e.pdf
+
+Picture: native960x54030fps, Blender Eevee4samples, local Metal. Ray tracing, motion blur and cast shadows off. All1800 times complete their same-time endpoints and atomic picture/state/index before advancing; <=60actual endpoint calls per fresh sequential native child. One whole lease with protected43218108416-byte reserve; detailed source PBR textures remain packed. The exact endpoint-composition/flow recipes are embedded in the complete editable and preserved as matching external scripts.
+
+Narration: ElevenLabs Adam, elevenlabs/tts/eleven-v4; one complete required take after full useful picture lock. Request 01a23758-8f72-7712-80a5-282b14954487; submission key 640679a4-d05d-4998-b0c6-5a69fbe54d1e. Stability0.65, similarity0.75, English, text normalizationon, timestamps, mp3_44100_192. Original MP3, request/result/alignment and script are cached locally. Complete natural-tempo speech is used once; only quiet pause placement changes. Final48kHz stereoAAC derives from the matching packed48kHz stereoPCM in the editable. No James relabeling, local substitute, paid test/variant/reissue, SFX or music.
+
+Editable: real detailed installed3D plus separate native generic comparison scene and full1800-frame matching picture/packed Adam timeline. Keep the ENTIRE new workfolder, relative render/frames and audio, and retained old source dependencies for a rebuild. Native material opacity previews remain editable; exact display-space endpoint composition and flow overlays use the matching embedded production recipes. No movie-plane substitute for the native geometry.
