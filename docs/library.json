@@ -1161,6 +1161,28 @@
       "review_status": "Awaiting review",
       "caption_free": true,
       "take_label": "First take"
+    },
+    {
+      "id": "suspension-system",
+      "topic": "Suspension System",
+      "title": "Suspension System",
+      "version": "v001",
+      "category": "Suspension",
+      "description": "How a generic front MacPherson suspension connects the wheels, arms, joints, springs, dampers and stabilizer. Matched road-input examples show normal and reduced damping; layouts and possible symptoms vary.",
+      "note": "Review draft \u00b7 Not approved yet. Detailed 540p teaching preview with illustrative motion; awaiting human feedback.",
+      "duration": 60,
+      "file": "media/suspension-system-v001-review-draft.mp4",
+      "poster": "media/suspension-system-v001.jpg",
+      "captions": null,
+      "credits": "media/suspension-system-v001-credits.txt",
+      "bytes": 8802628,
+      "sha256": "203b155c95ac08d9c7e53a2ed6f4878812a31ba6a6ad579d4f42e436c239a030",
+      "fps": "30/1",
+      "stage": "review_draft",
+      "resolution": "540p",
+      "review_status": "Awaiting review",
+      "caption_free": true,
+      "take_label": "First take"
     }
   ],
   "topics": [
@@ -1780,6 +1802,14 @@
       "category": "Transmission",
       "video_id": null,
       "status": "To build"
+    },
+    {
+      "id": "texas-suspension-system",
+      "name": "Suspension System",
+      "category": "Suspension",
+      "video_id": "suspension-system",
+      "status": "Review draft saved",
+      "source": "Additional Texas client request"
     }
   ],
   "source": "Corrected user screenshot set IMG_0183.PNG through IMG_0203.PNG",

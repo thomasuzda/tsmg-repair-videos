@@ -1,0 +1,31 @@
+Suspension System v001 — 540p review draft / Awaiting user review
+TSMG customer teaching film. Native 960x540,30fps, Eevee4, white studio. No narration subtitles, bottom tags, embedded caption tracks or Credits UI.
+
+Vehicle artwork:2025 Toyota Camry XV80 Hybrid by Ddiaz Design (DdiazDesign).
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Creative Commons Attribution-NonCommercial-ShareAlike4.0 International:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adaptations retain the detailed source car, physical TSMG emblems, fitted cabin/glass and realistic suspension geometry. Generic front MacPherson teaching assembly adapted from the detailed installed Coil/Alignment/Sway source:lower arms, ball joints, knuckles, source round-wire springs/struts, fixed cradle, rack/tie rods, brake/hub/wheels and flexible leads. This film adds supported sealed stabilizer joints, bored mounting eyes, revised lead retention and coherent prescribed road/body motion. Adapted material shared under CC BY-NC-SA4.0. Source provided as-is, no endorsement. Commercial permission remains unresolved; no clearance claimed.
+
+Source identity and full editable project/relative frame sequence retained with this folder. Original donor films/native/audio/proofs remain unchanged. No generative replacement, frame interpolation, frozen moving states, mixed render engines or cloud render. All times evaluated explicitly; every in-place fade uses opaque/hidden native endpoints at the same actual frame and camera. Body clearance is a teaching reveal, not a service step. Full wheel/tire geometry stays opaque and mounted.
+
+Model scope:generic educational FRONT-strut architecture, not exact Toyota OEM CAD, validated vehicle dynamics or independent mechanical certification. The spring supports load; the damper controls oscillation; the lower arm/strut locate the wheel. The anti-roll bar responds to differential travel through mounted links and supported bushings. Actual attachment/seat/pivot constraints and road-contact geometry are checked, but prescribed slowed response is illustrative. One reduced-damping comparison uses the same bump/speed/camera as normal. Symptoms overlap other faults; no diagnosis, service procedure, safety guarantee, prices or shop promises. Detailed rear geometry is whole-car static context, not a separately simulated rear lesson.
+
+Primary manufacturer/component references:
+Toyota,2025 Camry manufacturer brochure — vehicle appearance:
+https://www.toyota.com/content/dam/toyota/brochures/pdf/2025/my25-camry-ebrochure.pdf
+Toyota design publication,front MacPherson arrangement (archived manufacturer document, generic architecture):
+https://toyotamanuals.gitlab.io/RM01J1E/htmlweb/rm01j1e/ncf/ncf193e/m_ch_0120.pdf
+Monroe,Shocks vs Struts — springs/load, damping, strut locating function and reduced-damping effects:
+https://www.monroe.com/technical-resources/shocks-101/shocks-vs-struts.html
+MOOG,Inside the Sway Bar Link — sealed socket/boot/stud construction:
+https://www.moogparts.com/en-ca/technologies/articles/inside-the-sway-bar-link.html
+MOOG,Suspension components — round-wire coil/control-arm/bushing construction:
+https://www.moogparts.com/parts/suspension.html
+US Navy manufacturer-independent primary training publication — stabilizer torsion/differential travel:
+https://media.defense.gov/2014/Jun/20/2002655912/-1/-1/1/140620-N-ZZ182-6554.pdf
+Source-specific claim/appearance mapping and cached reference identities accompany the project. Reference pictures inform review and are not inserted into the film.
+
+Narration:preferred ElevenLabs James—Husky Storyteller,voice EkK5I93UQWFDigLMpZcX. One necessary full take after complete picture lock,request01a23474-469b-7dd1-b8b7-7e8fb17d27f0,elevenlabs/tts/eleven-v4,stability0.65/similarity0.75. Exact original/request/result/character timestamps retained. All spoken samples remain at natural tempo/pitch;2.46seconds of measured quiet paragraph gaps shortened and one cause/fault sentence swapped for visual sync. Original order/audio preserved separately.48kHz stereo delivery. No borrowed soundtrack or added sound effects.
+
+Review limits:internal actual encoded/native review is not human approval, independent human hearing, OEM verification or engineering certification. Complete exact-byte review and release records are stored in qa/owner-completion.json after actual delivery.
