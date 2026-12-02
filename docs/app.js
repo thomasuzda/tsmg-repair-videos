@@ -28,6 +28,8 @@
   const remaining = data.topics.filter(function (topic) { return !topic.video_id; }).length;
   document.querySelector('.sidebar [data-view="saved"] .nav-count').textContent = data.videos.length;
   document.querySelector('.view-tabs [data-view="saved"] span').textContent = data.videos.length;
+  document.querySelector('.sidebar [data-view="all"] .nav-count').textContent = data.topics.length;
+  document.querySelector('.view-tabs [data-view="all"] span').textContent = data.topics.length;
   document.querySelector('.view-tabs [data-view="planned"] span').textContent = remaining;
   document.getElementById('stat-video-count').textContent = String(data.videos.length).padStart(2, '0');
   document.getElementById('stat-remaining-count').textContent = remaining;
