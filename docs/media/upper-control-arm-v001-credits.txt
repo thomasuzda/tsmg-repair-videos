@@ -1,0 +1,27 @@
+Upper Control Arm v001 — complete 540p review draft
+TSMG customer education. 60 seconds; native960x540,30fps, Eevee4/4samples. Internal review draft, not human-approved or certified client-ready.
+
+Vehicle artwork:2025 Toyota Camry XV80 Hybrid by Ddiaz Design (DdiazDesign).
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Creative Commons Attribution-NonCommercial-ShareAlike4.0 International:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adaptation:TSMG fitted cabin, floor, dashboard, seats, steering and navigation display; generic double-wishbone teaching architecture, upper/lower arms, fitted pivots/brackets, knuckle, lower-arm spring/damper and sectioned upper ball joint. Retained detailed donor wheel/brake/hub and steering context. Adapted vehicle artwork is shared under CC BY-NC-SA4.0. Source supplied as-is, no endorsement. Commercial permission remains unresolved; no clearance is claimed. Full attribution stays in this companion and movie metadata; no credits interface or narration captions.
+
+Narration:ElevenLabs James—Husky Storyteller, voice EkK5I93UQWFDigLMpZcX. ONE necessary full take after complete picture lock. Endpoint elevenlabs/tts/eleven-v4; request 01a234d5-8f01-7af2-815f-a8d9f6f2a193; stability0.65/similarity0.75/English/mp3_44100_192. Original MP3, exact script/request/result and provider character timestamps are preserved. Natural source pitch and tempo unchanged; all decoded source samples retained once in six paragraph placements. Finite60s48kHz stereo PCM mix, -16LUFS loudness target, -2dB true-peak target and latency-compensated limiter. No music, fake clunks, sound effects or additional paid takes. Automated transcription, timing and signal checks do not constitute independent human hearing.
+
+Educational scope:the donor front MacPherson layout has NO upper control arm. This is an explicitly qualified GENERIC upper/lower wishbone derivative; the red donor car is artwork, not a Toyota OEM layout, service CAD, load model or engineering certification. Fixed inner pivots guide a shaped upper arm and longer lower arm; the outer ball joint permits knuckle articulation. The lower arm supports the spring/damper. The installed steering link and wheel/brake assembly remain connected. Prescribed wheel travel is illustrative, without calibrated tire-road forces. ONE fault is enlarged radial clearance at the upper ball joint under the same input/view; no grease leak, torn boot or inevitable separation is asserted. Possible clunks, alignment changes and uneven tire wear have other causes. No repair, inspection, testing, pricing, service procedure or shop promise.
+
+Realism limits:useful-size assemblies were reviewed against actual manufacturer/architecture images and actual native/encoded pictures. The per-object ledger records grouped assembly evidence and unresolved tiny/occluded context; inventory is not a visible-object count. No blanket all-object realism, OEM, manufacturing or individual customer diagnosis is claimed. Thread crests are simplified, not a manufacturing helix; wide-view studio floor contact shading is illustrative. Four-sample540p output is a review draft.
+
+Primary references reviewed:
+MOOG—All about ball joints:
+https://www.moogparts.com/parts-matter/all-about-ball-joints.html
+MOOG—Signs of a failing control arm:
+https://www.moogparts.com/parts-matter/Signs-of-a-Failing-Control-Arm.html
+Altair MotionView—Front SLA suspension with two-piece lower control arm:
+https://2025.help.altair.com/2025/hwdesktop/hwx/topics/motionview/front_sla_2pc_lca_r.htm
+Reference photos/diagram support construction and claim review; they are not inserted in the movie.
+
+Native production:explicitly evaluated1800 native integer-time pictures; actual3599 integer/half-frame connection/camera/mechanics checks. Same-time visibility endpoints composited over white with smooth in-place fades, with no optical interpolation or repeated frozen motion. Local Metal/Eevee4; at most60 actual endpoint renders per fresh sequential child. Original sources, failed gates, complete pictures, scripts, native versions, audio and checkpoint evidence are preserved. Two safely ended producer attempts (a stale imported storage classifier and redundant persistent scratch files) preceded the recovered whole production lease. The sole final-render recovery changed only the overwritten scratch filename, with exact existing pictures preserved; no source/media was discarded. Historical alignment apparatus and unrelated exhaust context are excluded; relevant mounts/rails/mechanism remain. Exact source/recipe identity and technical/browser/native QA are recorded in companion JSON evidence.
+
+Complete editable:delivery/Upper-Control-Arm-v001-EDITABLE.blend contains the articulated native3D scene, full matching picture/audio edit timeline, matching embedded source scripts and packed car textures. Keep the entire upper-control-arm-explainer-v001-texas-draft folder for relative picture/audio assets. Original native-r04 plus frozen r06 recipe reproduces the production mechanism; direct3D visibility uses endpoint keys, while the full EDIT timeline preserves the exact film fades and wheel translucency. No ZIP or optional duplicate source package.

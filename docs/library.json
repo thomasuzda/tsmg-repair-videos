@@ -1184,6 +1184,28 @@
       "review_status": "Awaiting review",
       "caption_free": true,
       "take_label": "First take"
+    },
+    {
+      "id": "upper-control-arm",
+      "topic": "Upper Control Arm",
+      "title": "Upper Control Arm",
+      "version": "v001",
+      "category": "Suspension",
+      "description": "How an upper control arm guides the wheel through its chassis pivots and outer ball joint in a generic double-wishbone layout. A matched enlarged joint-play example explains possible effects; layouts and symptoms vary.",
+      "note": "Review draft \u00b7 Not approved yet. Detailed 540p teaching preview with illustrative motion; awaiting human feedback.",
+      "duration": 60,
+      "file": "media/upper-control-arm-v001-review-draft.mp4",
+      "poster": "media/upper-control-arm-v001.jpg",
+      "captions": null,
+      "credits": "media/upper-control-arm-v001-credits.txt",
+      "bytes": 9450222,
+      "sha256": "d964fb1109914888132b75247a97be3ed07a31152a24fccc139ab052022f120f",
+      "fps": "30/1",
+      "stage": "review_draft",
+      "resolution": "540p",
+      "review_status": "Awaiting review",
+      "caption_free": true,
+      "take_label": "First take"
     }
   ],
   "topics": [
@@ -1809,6 +1831,14 @@
       "name": "Suspension System",
       "category": "Suspension",
       "video_id": "suspension-system",
+      "status": "Review draft saved",
+      "source": "Additional Texas client request"
+    },
+    {
+      "id": "texas-upper-control-arm",
+      "name": "Upper Control Arm",
+      "category": "Suspension",
+      "video_id": "upper-control-arm",
       "status": "Review draft saved",
       "source": "Additional Texas client request"
     }
