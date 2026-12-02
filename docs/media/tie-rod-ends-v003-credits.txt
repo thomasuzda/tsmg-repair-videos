@@ -1,0 +1,37 @@
+TIE ROD ENDS — v003 customer teaching REVIEW DRAFT
+960×540, native 30 fps, local Metal/Eevee, 4 samples. Internal draft; Main alone handles publication and approval status.
+
+Vehicle credit and license:
+2025 Toyota Camry XV80 Hybrid by DdiazDesign
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+CC BY-NC-SA 4.0 — https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adapted detailed red vehicle and installed steering exterior from the preserved canonical Sway source. Attribution, noncommercial and share-alike terms apply. No endorsement is implied. Commercial client/shop use requires appropriate permission from the rights holder; such commercial permission has not been established in this production.
+
+Teaching additions and limits:
+The connected installed view shows the rack, healthy bellows, rod/adjustment hardware, retained outer joint, supported knuckle and detailed wheel/hub/brake context. A fixed-length rod and a finite steering motion about the lower-ball/upper-strut support axis illustrate steering transfer. The motion is a generic unloaded kinematic teaching example, not calibrated loaded dynamics, donor geometry certification or a measured steering response.
+A separate enlarged GENERIC rear-half section shows a retained smooth ball, bearing liner, formed metal housing/closure, intact sectioned boot, fitted stud/arm taper and secured nut. The viewing cut is analytical, not a boot fault. Source exterior artwork does not establish donor/OEM hidden internals, bearing material, dimensions, clearances or loads.
+The healthy and worn examples receive the same rod command. ONE finite localized liner wear pocket illustrates free-play take-up at reversal before the supported output follows. Clearance is exaggerated for visibility, with no real dimension or delay implied. Normal articulation remains distinct from translational free play. The boot, rack and fasteners stay healthy. No detachment, second fault, repair walkthrough, diagnosis, pricing or shop promise is depicted. Symptoms have other possible causes; no alignment, tire-life, fuel-economy or stopping guarantee is made.
+
+Primary manufacturer facts checked 2026-12-02:
+MOOG, What’s Inside a Socket-Style Chassis Part?
+https://www.moogparts.com/parts-matter/Whats-Inside-a-Socket-Style-Part.html
+MOOG Problem Solver Bulletin 216001, specific Ford/Lincoln bearing-wear example (general mechanism only):
+https://www.moogparts.com/content/dam/marketing/North-America/moog/pdf/problemsolver/english/MOOG_PS_Bulletin_216001_ES800781_ES800782_EN.pdf
+MOOG, steering/alignment complaints and multiple possible causes:
+https://www.moogparts.com/parts-matter/car-alignment.html
+Mercedes-Benz XENTRY LI46.35-P-071461, possible outer-joint wear and knocking (no bellows failure or service procedure adopted):
+https://static.nhtsa.gov/odi/tsbs/2020/MC-10178730-9999.pdf
+Detailed claim boundaries: sources/claim-source-map.json.
+
+Visual standard and preservation:
+Compared FULL actual published Brakes v016 and prior Tie Rod v002 encoded movies at normal 1×, with useful-size images. Retained useful shaped socket materials and detailed red car; revised connected steering, supports, installed joint/hardware, camera/reveals, and removed flat wheel symbols. All prior versions, James audio, failures and QA remain preserved. Review is focused on featured families and visible teaching, not a certification of every hidden source object or client readiness.
+
+Narration and review limits:
+Native Adam, ElevenLabs eleven-v4, stability0.65, similarity0.75, English, mp3_44100_192, timestamps and text normalization on. The exact single cached full take, originally recorded after the v003 picture lock, is reused in this correction; no paid tests, variants or new voice requests. Exact request, result, original, timings and adopted PCM accompany the project. Natural tempo and pitch are preserved; only quiet pause placement is adjusted. Independent cached CPU recognition and AAC/PCM fidelity checks are machine review, not independent human-hearing certification.
+
+Editable:
+Open ../Tie-Rod-Ends-v003-Cabin-Corrected-r01-EDITABLE.blend. Keep the WHOLE recovery folder and existing v003/v002 dependencies. The full picture timeline resolves //frames/, with packed exact Adam PCM and source images; the separate REAL 3D scene has baked native30fps steering, ball/stud/support, seal and camera animation. Exact authoring sources and lock/claim/narration references are embedded. The reusable mechanical recipe also retains its exact v002 film.py dependency in the existing project. New frozen qa/owner-corrected-completion.json binds corrected artifacts, reviews and release. The original v003 qa/owner-completion.json is retained unchanged as the rejected candidate receipt.
+
+FOCUSED CABIN-CONTEXT CORRECTION r01
+Main independently rejected the original v003 encoded reveal: cabin pedals and a disconnected dashboard speaker surface remained after the shell faded. That original movie/native/editable/QA and frozen owner-completion remain unchanged. Exact evaluated source-face matching identified the complete original speaker and two pedal material families; these now share the surrounding shell fade. The opposite body hose union/bracket and four body-only floor/rocker weld witnesses also share the shell fade. Installed steering, suspension, brake and mounting supports, all generic joint geometry/actions, camera story and single cached Adam take are retained. Only affected native times are rendered; unchanged exact same-time output requires explicit geometry/material/state proof.
+This remains an internally reviewed draft, pending Main verification/publication; no human approval, OEM internals/load/hidden-object certification or commercial permission is implied.
