@@ -1,0 +1,15 @@
+BRAKE PADS & BRAKE SYSTEM — v017 customer explainer
+Complete narrated 720p review draft • 92 seconds • 2203 frames at 24 fps
+Canonical topic02-04 / video_id brake-system
+
+Vehicle artwork: 2025 Toyota Camry XV80 Hybrid, DdiazDesign.
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Source license: Creative Commons Attribution-NonCommercial-ShareAlike4.0.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Commercial permission remains unresolved; this draft does not establish permission for commercial use. Preserve attribution and applicable share-alike terms for derivatives. Toyota artwork is a donor visual asset, not proof of application-specific hybrid brake internals.
+
+Derivative work: TSMG workspace. v017 is a new cut written for a customer who has already been told the repair is needed: opening drive, brake parts coming apart, pedal and brake lines, all four brakes, caliper cutaway squeezing the pads, new pad beside a worn pad, metal-on-metal sparks, hot disc, stopping distance, wheel-off view and closing drive. The front brake is a generic blue opposed-piston caliper on a slotted two-piece disc, built for clear demonstration; it is not this car's factory brake.
+
+Narration: ElevenLabs "James" voice generated through fal. No music or sound effects. No on-screen text or captions in the picture.
+
+Scope and limits: generic customer teaching model, not exact Toyota OEM parts, not a repair tutorial and not a diagnosis. Wear, heat and stopping-distance scenes are illustrative. Selected by the owner on 2026-12-03 as the preferred cut. Ready for approval / Not approved yet. Earlier versions and their credits remain in this folder unchanged.
