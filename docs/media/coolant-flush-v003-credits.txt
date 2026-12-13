@@ -1,0 +1,15 @@
+COOLANT FLUSH — v003 customer explainer
+Complete narrated 720p review draft • 87 seconds • 2096 frames at 24 fps
+video_id coolant-flush
+
+Vehicle artwork: 2025 Toyota Camry XV80 Hybrid, DdiazDesign.
+https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae
+Source license: Creative Commons Attribution-NonCommercial-ShareAlike4.0.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Commercial permission remains unresolved; this draft does not establish permission for commercial use. Preserve attribution and applicable share-alike terms for derivatives. The car is shown as a generic gray car with logos removed; demonstration parts are generic teaching models, not this car's factory parts.
+
+Derivative work: TSMG workspace. v003 is a cut written for a customer who has already been told the repair is needed. A closer look at what your technician showed you: how coolant carries engine heat to the radiator, what the water pump and thermostat do, and how old coolant loses its protection and lets rust and scale build up.
+
+Narration: ElevenLabs "James" voice generated through fal. No music or sound effects. No on-screen text, captions or end card in the picture.
+
+Scope and limits: generic customer teaching model, not exact OEM parts, not a repair tutorial and not a diagnosis. Wear and fault scenes are illustrative and exaggerated for clarity. Published 2026-12-12 as the latest finished cut from the owner's production chat. Ready for approval / Not approved yet. Earlier versions and their credits remain in this folder unchanged.

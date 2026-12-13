@@ -8,7 +8,7 @@ Brakes,Faulty Wheel Speed Sensor,Review draft saved,v001,media/wheel-speed-senso
 Brakes,Worn Brake Rotor,Review draft saved,v001,media/worn-brake-rotor-v001-review-draft.mp4
 Clutch,Dual Mass Flywheel,To build,,
 Clutch,Worn Clutch,To build,,
-Cooling,Coolant Flush,Review draft saved,v002,media/coolant-flush-v002-review-draft.mp4
+Cooling,Coolant Flush,Review draft saved,v003,media/coolant-flush-v003-review-draft.mp4
 Cooling,Cooling System,To build,,
 Cooling,Cracked Radiator Hose,Review draft saved,v001,media/cracked-radiator-hose-v001-review-draft.mp4
 Cooling,Heater Core,Review draft saved,v001,media/heater-core-v001-review-draft.mp4
@@ -52,7 +52,7 @@ Exhaust,Failed Catalytic Converter,Review draft saved,v001,media/failed-catalyti
 Fuel System,Clogged Injector,Review draft saved,v001,media/clogged-injector-v001-review-draft.mp4
 Fuel System,Fuel Filter,To build,,
 Fuel System,Fuel Pump,Review draft saved,v001,media/fuel-pump-v001-review-draft.mp4
-Fuel System,Fuel System Cleaning,To build,,
+Fuel System,Fuel System Cleaning,Review draft saved,v001,media/fuel-injector-cleaning-v001-review-draft.mp4
 Fuel System,High Pressure Fuel Pump,To build,,
 Heating and A/C,A/C Compressor Failure,Video saved,v024,media/ac-compressor-v024-approval.mp4
 Heating and A/C,A/C Condenser,Review draft saved,v001,media/ac-condenser-v001-review-draft.mp4
@@ -65,7 +65,7 @@ Maintenance,Oil and Filter Change,Review draft saved,v002,media/oil-filter-chang
 Steering,Power Steering Fluid Service,To build,,
 Steering,Power Steering Pump,To build,,
 Steering,Steering Rack Leaks,To build,,
-Steering,Tie Rod Ends,Review draft saved,v003,media/tie-rod-ends-v003-review-draft.mp4
+Steering,Tie Rod Ends,Review draft saved,v004,media/tie-rod-ends-v004-review-draft.mp4
 Suspension,Ball Joint,Review draft saved,v007,media/ball-joint-v007-review-draft.mp4
 Suspension,Coil Spring,Review draft saved,v007,media/coil-spring-v007-review-draft.mp4
 Suspension,Control Arm Bushing,Review draft saved,v001,media/control-arm-bushing-v001-review-draft.mp4
@@ -84,8 +84,11 @@ Tires and Wheels,Wheel Balance,Review draft saved,v002,media/wheel-balance-v002-
 Tires and Wheels,Wheel Bearing,Review draft saved,v002,media/wheel-bearing-v002-review-draft.mp4
 Transmission,Automatic Transmission,Review draft saved,v001,media/automatic-transmission-v001-review-draft.mp4
 Transmission,Leaking Transmission Pan,Review draft saved,v001,media/leaking-transmission-pan-v001-review-draft.mp4
-Transmission,Transmission Fluid Exchange,To build,,
+Transmission,Transmission Fluid Exchange,Review draft saved,v001,media/transmission-fluid-v001-review-draft.mp4
 Transmission,Transmission Pan Gasket and Filter,To build,,
 Transmission,Transmission Valve Body,To build,,
-Suspension,Suspension System,Review draft saved,v003,media/suspension-system-v003-review-draft.mp4
-Suspension,Upper Control Arm,Review draft saved,v002,media/upper-control-arm-v002-review-draft.mp4
+Suspension,Suspension System,Review draft saved,v004,media/suspension-system-v004-review-draft.mp4
+Suspension,Upper Control Arm,Review draft saved,v003,media/upper-control-arm-v003-review-draft.mp4
+Suspension,Lower Control Arm,Review draft saved,v001,media/lower-control-arm-v001-review-draft.mp4
+Fuel System,Fuel Injector,Review draft saved,v001,media/fuel-injector-v001-review-draft.mp4
+Brakes,Brake Fluid Flush,Review draft saved,v001,media/brake-fluid-flush-v001-review-draft.mp4
