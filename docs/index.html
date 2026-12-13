@@ -4,69 +4,47 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#152624">
-  <meta name="description" content="Your saved automotive repair explainer videos, organized by part, with the full production topic list.">
-  <title>Repair Video Library · TSMG</title>
+  <meta name="description" content="TSMG repair explainer videos ready for approval.">
+  <title>Repair Videos · TSMG</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=clear-approval-20261125">
-  <script src="catalog-data.js?v=tire-rod-v005-20261213" defer></script>
-  <script src="video-approvals.js?v=clear-approval-20261125" defer></script>
-  <script src="app.js?v=tire-rod-v005-20261213" defer></script>
-  <script src="video-notes.js?v=approval-selection-20261120" defer></script>
+  <link rel="stylesheet" href="style.css?v=one-page-20261213">
+  <script src="catalog-data.js?v=one-page-20261213" defer></script>
+  <script src="app.js?v=one-page-20261213" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to library</a>
-  <aside class="sidebar">
-    <a class="brand" href="#saved" aria-label="TSMG video library home"><span class="brand-mark">T<span>↗</span></span><span><strong>TSMG</strong><small>REPAIR EXPLAINERS</small></span></a>
-    <div class="side-caption">YOUR WORKSPACE</div>
-    <nav aria-label="Library navigation">
-      <button class="nav-item" data-view="ready"><span class="nav-icon">✓</span>Ready for approval<span class="nav-count">—</span></button>
-      <button class="nav-item" data-view="drafts"><span class="nav-icon">◷</span>Drafts<span class="nav-count">23</span></button>
-      <button class="nav-item active" data-view="saved"><span class="nav-icon">▷</span>Saved videos<span class="nav-count">25</span></button>
-      <button class="nav-item" data-view="all"><span class="nav-icon">☷</span>Full build list<span class="nav-count">88</span></button>
-    </nav>
-    <div class="side-note"><span class="green-dot"></span> One library. Every explainer.<p>Find a saved film or choose the next part to build.</p></div>
-    <a class="car-link" href="https://camry-chassis-inspector-v015.theservicema-7423.chatgpt.site" target="_blank" rel="noopener">Open car assembly studio <span>↗</span></a>
-  </aside>
-  <main id="main">
-    <header class="page-header"><div><div class="eyebrow">THE VIDEO COLLECTION</div><h1>Your repair explainers.</h1><p class="intro">The films you’ve made. The parts you’ll explain next.</p></div><span class="owner-badge"><span class="green-dot"></span>Public library</span></header>
-    <section class="stats" aria-label="Library totals"><div><strong id="stat-video-count">25</strong><span>videos saved</span></div><div><strong id="stat-remaining-count">63</strong><span>entries to build</span></div><div><strong>20</strong><span>vehicle systems</span></div><a href="Explainer-Build-List.csv" download>Download full list <span>↓</span></a></section>
-    <section id="watch-section" class="watch-section" aria-labelledby="watch-title" hidden>
-      <div class="section-heading"><a class="back-to-videos" href="#saved">← Saved videos</a><span class="quiet" id="watch-format">Saved copy</span></div>
-      <div class="watch-layout">
-        <div class="player-wrap"><video id="player" controls playsinline preload="none" aria-label="Selected video">Your browser cannot play this video. Use the download link below.</video><div id="video-error" class="video-error" role="status" hidden>Playback could not load. You can still download the saved MP4 below.</div></div>
-        <div class="watch-detail"><span id="watch-category" class="category-label"></span><div class="watch-heading"><h2 id="watch-title" tabindex="-1"></h2><span id="review-state" class="review-state approval-badge" role="status" aria-live="polite">Checking approval…</span></div><div class="video-meta"><span id="watch-time"></span><span class="meta-dot">·</span><span id="watch-version"></span><span class="meta-dot">·</span><span id="watch-quality"></span></div><p id="watch-description"></p><a id="download-video" class="primary-action" download>Download video <span>↓</span></a><section class="review-actions" aria-label="Video approval">
-          <h3 class="review-action-title">Review this version</h3>
-          <div class="review-buttons"><button id="approve-video" class="review-approve" type="button" disabled>Approve</button><button id="needs-work-video" class="review-needs-work" type="button" disabled>Needs work</button></div>
-          <p id="review-message" role="status" aria-live="polite"></p><button id="retry-review" class="review-retry" type="button" hidden>Retry</button>
-          <p class="review-shared">Decisions are shared across this library and apply to this video version.</p>
-        </section><div class="secondary-actions" hidden><a id="download-captions" download hidden>Captions</a></div><button class="notes-open-action" id="open-video-note" type="button" aria-controls="note-form">Add a note</button><p class="file-note" id="file-note">Saved copy · MP4</p></div>
-      </div>
-      <section class="video-notes" id="video-notes" aria-labelledby="notes-heading">
-        <div class="notes-heading-row"><div><h2 id="notes-heading">Video notes</h2><p>Shared with everyone who visits this library.</p></div><button id="refresh-notes" class="notes-quiet-button" type="button">Refresh</button></div>
-        <form id="note-form" hidden>
-          <label for="note-author">Your name <span>(optional)</span></label><input id="note-author" name="author" maxlength="60" autocomplete="nickname" placeholder="Name">
-          <label for="note-text">Your note</label><textarea id="note-text" name="text" rows="4" maxlength="2000" required placeholder="What would you like to change or keep?" aria-describedby="note-public-hint note-status"></textarea>
-          <div class="note-form-meta"><label class="note-timestamp"><input id="note-include-time" type="checkbox" checked>Link to <span id="note-time-label">0:00</span> in this version</label><span id="note-character-count">0 / 2,000</span></div>
-          <p id="note-public-hint" class="notes-public-hint">This note will be public. Display names are entered by visitors.</p>
-          <div class="note-form-actions"><button id="save-note" class="note-save" type="submit">Save note</button><button id="cancel-note" class="notes-quiet-button" type="button">Cancel</button></div>
-        </form>
-        <p id="note-status" class="note-status" role="status" aria-live="polite"></p>
-        <ol id="note-list" class="note-list"></ol>
-        <button id="more-notes" class="notes-quiet-button" type="button" hidden>Load older notes</button>
-      </section>
-    </section>
-    <section class="collection" aria-labelledby="collection-title">
-      <div class="collection-top"><h2 id="collection-title">Saved videos</h2><div class="view-tabs" role="group" aria-label="Choose collection"><button data-view="ready" aria-pressed="false">Ready for approval <span>—</span></button><button data-view="drafts" aria-pressed="false">Drafts <span>23</span></button><button class="active" data-view="saved" aria-pressed="true">Saved <span>25</span></button><button data-view="needs-work" aria-pressed="false">Needs work <span>—</span></button><button data-view="all" aria-pressed="false">All topics <span>88</span></button><button data-view="planned" aria-pressed="false">To build <span>63</span></button></div></div>
-      <div class="filters"><label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Search parts or systems</span><input type="search" id="search" placeholder="Search parts or systems…" autocomplete="off"></label><label class="system-select"><span class="sr-only">Filter by vehicle system</span><select id="system"><option value="">All systems</option></select></label></div>
-      <div class="results-line"><span id="result-count" aria-live="polite">7 saved videos</span><button id="clear-filters" hidden>Clear filters</button></div>
-      <div class="review-load" id="review-load" hidden><p id="review-load-message" role="status"></p><button class="review-retry" type="button" hidden>Retry</button></div>
-      <div id="video-grid" class="video-grid"></div>
-      <div id="topic-list" class="topic-list" hidden></div>
-      <div id="empty" class="empty" hidden><span aria-hidden="true">⌕</span><h3>No matching results</h3><p>Try another part name or look through the full build list.</p><button id="show-all" class="text-action">View all topics →</button></div>
-      <div id="pending-name" class="pending-name" hidden><span>i</span><p><strong>One name still needs confirming.</strong> The tenth Engine entry was obscured in the original screenshot. It’s kept in the list as “name pending.”</p></div>
-    </section>
-    <footer><span>TSMG · Repair Video Library</span><span>Saved films are hosted copies. Original project files stay preserved.</span><a href="library.json" download>Download library data ↓</a></footer>
-  </main>
+  <header class="top">
+    <p class="brand">TSMG</p>
+    <h1>Repair videos</h1>
+    <p id="summary" class="summary" role="status"></p>
+    <p id="load-error" class="load-error" hidden>Approval status didn’t load. <button id="retry" type="button">Try again</button></p>
+  </header>
+  <main id="videos" class="videos"></main>
+  <noscript><p class="summary">Turn on JavaScript to see the videos.</p></noscript>
 
+  <template id="video-template">
+    <article class="video">
+      <video controls playsinline preload="none"></video>
+      <div class="title-row"><h2></h2><span class="status"></span></div>
+      <p class="meta"></p>
+      <div class="actions">
+        <button class="approve" type="button" aria-pressed="false" disabled>Approve</button>
+        <button class="needs-work" type="button" aria-pressed="false" disabled>Needs work</button>
+        <button class="notes-toggle" type="button" aria-expanded="false">Notes</button>
+        <a class="download" download>Download</a>
+      </div>
+      <p class="message" role="status"></p>
+      <section class="notes" hidden>
+        <ol class="note-list"></ol>
+        <button class="older" type="button" hidden>Older notes</button>
+        <form>
+          <label>Note <textarea name="text" rows="3" maxlength="2000" required></textarea></label>
+          <label>Your name (optional) <input name="author" maxlength="60" autocomplete="nickname"></label>
+          <label class="stamp"><input name="stamp" type="checkbox"> <span>Link to 0:00 in the video</span></label>
+          <button class="save" type="submit">Save note</button>
+          <p class="hint">Anyone with this link can read notes.</p>
+        </form>
+      </section>
+    </article>
+  </template>
 </body>
 </html>

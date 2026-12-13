@@ -1,20 +1,20 @@
 System,Explainer,Library status,Saved version,Video filename
-Body and Lights,Window Regulator,Review draft saved,v001,media/window-regulator-v001-review-draft.mp4
-Brakes,ABS System,Review draft saved,v001,media/abs-system-v001-review-draft.mp4
-Brakes,Brake Caliper Piston,Review draft saved,v001,media/brake-caliper-piston-v001-review-draft.mp4
-Brakes,Brake Master Cylinder,Review draft saved,v001,media/brake-master-cylinder-v001-review-draft.mp4
+Body and Lights,Window Regulator,To build,,
+Brakes,ABS System,To build,,
+Brakes,Brake Caliper Piston,To build,,
+Brakes,Brake Master Cylinder,To build,,
 Brakes,Brake Pads,Review draft saved,v017,media/brake-system-v017-review-draft.mp4
-Brakes,Faulty Wheel Speed Sensor,Review draft saved,v001,media/wheel-speed-sensor-v001-review-draft.mp4
-Brakes,Worn Brake Rotor,Review draft saved,v001,media/worn-brake-rotor-v001-review-draft.mp4
+Brakes,Faulty Wheel Speed Sensor,To build,,
+Brakes,Worn Brake Rotor,To build,,
 Clutch,Dual Mass Flywheel,To build,,
 Clutch,Worn Clutch,To build,,
 Cooling,Coolant Flush,Review draft saved,v003,media/coolant-flush-v003-review-draft.mp4
 Cooling,Cooling System,To build,,
-Cooling,Cracked Radiator Hose,Review draft saved,v001,media/cracked-radiator-hose-v001-review-draft.mp4
-Cooling,Heater Core,Review draft saved,v001,media/heater-core-v001-review-draft.mp4
+Cooling,Cracked Radiator Hose,To build,,
+Cooling,Heater Core,To build,,
 Cooling,Leak from Radiator Core,To build,,
-Cooling,Leaking Water Pump,Review draft saved,v002,media/leaking-water-pump-v002-review-draft.mp4
-Cooling,Thermostat,Review draft saved,v002,media/thermostat-v002-review-draft.mp4
+Cooling,Leaking Water Pump,To build,,
+Cooling,Thermostat,To build,,
 Diesel,Diesel Exhaust Fluid (DEF) System,To build,,
 Diesel,Diesel Particulate Filter,To build,,
 Diesel,Glow Plug,To build,,
@@ -23,67 +23,67 @@ Driveline,Differential Service,To build,,
 Driveline,Transfer Case Fluid Service,To build,,
 Driver Assistance,ADAS Calibration,To build,,
 Driver Assistance,ADAS Windshield,To build,,
-Electrical,Alternator,Review draft saved,v001,media/alternator-v001-review-draft.mp4
-Electrical,Battery,Review draft saved,v002,media/battery-v002-review-draft.mp4
-Electrical,Corroded Electrical Connector,Review draft saved,v001,media/corroded-electrical-connector-v001-review-draft.mp4
+Electrical,Alternator,To build,,
+Electrical,Battery,To build,,
+Electrical,Corroded Electrical Connector,To build,,
 Electrical,Dashboard Warning Lights,To build,,
-Electrical,Starter Motor,Review draft saved,v001,media/starter-motor-v001-review-draft.mp4
+Electrical,Starter Motor,To build,,
 Engine,Accessory Drive Belt,Review draft saved,v009,media/accessory-drive-belt-v009-approval.mp4
 Engine,Cylinder Head Gasket,To build,,
 Engine,Engine Damage from Low Oil,To build,,
 Engine,Engine Oil Leaks,Ready for approval,v030,media/engine-oil-leak-v030-approval.mp4
 Engine,Rear Main Seal Leak,To build,,
-Engine,Timing Belt,Review draft saved,v001,media/timing-belt-v001-review-draft.mp4
-Engine,Timing Chain,Review draft saved,v001,media/timing-chain-v001-review-draft.mp4
-Engine,Valve Cover Gasket Leak,Review draft saved,v002,media/valve-cover-gasket-leak-v002-review-draft.mp4
+Engine,Timing Belt,To build,,
+Engine,Timing Chain,To build,,
+Engine,Valve Cover Gasket Leak,To build,,
 Engine,Worn Belt,To build,,
 Engine,Engine topic — name pending,Name pending,,
-Engine Management,Crankshaft Position Sensor,Review draft saved,v001,media/crankshaft-position-sensor-v001-review-draft.mp4
+Engine Management,Crankshaft Position Sensor,To build,,
 Engine Management,EGR Valve,To build,,
-Engine Management,EVAP Leak Detection,Review draft saved,v001,media/evap-leak-detection-v001-review-draft.mp4
+Engine Management,EVAP Leak Detection,To build,,
 Engine Management,EVAP System,To build,,
-Engine Management,Mass Air Flow (MAF) Sensor,Review draft saved,v002,media/mass-air-flow-sensor-v002-review-draft.mp4
+Engine Management,Mass Air Flow (MAF) Sensor,To build,,
 Engine Management,Oxygen Sensor,To build,,
-Engine Management,Vacuum Leak,Review draft saved,v001,media/vacuum-leak-v001-review-draft.mp4
-Exhaust,Exhaust Leak,Review draft saved,v001,media/exhaust-leak-v001-review-draft.mp4
+Engine Management,Vacuum Leak,To build,,
+Exhaust,Exhaust Leak,To build,,
 Exhaust,Exhaust Manifold Gasket Leak,To build,,
 Exhaust,Exhaust Muffler,To build,,
-Exhaust,Failed Catalytic Converter,Review draft saved,v001,media/failed-catalytic-converter-v001-review-draft.mp4
-Fuel System,Clogged Injector,Review draft saved,v001,media/clogged-injector-v001-review-draft.mp4
+Exhaust,Failed Catalytic Converter,To build,,
+Fuel System,Clogged Injector,To build,,
 Fuel System,Fuel Filter,To build,,
-Fuel System,Fuel Pump,Review draft saved,v001,media/fuel-pump-v001-review-draft.mp4
+Fuel System,Fuel Pump,To build,,
 Fuel System,Fuel System Cleaning,Review draft saved,v001,media/fuel-injector-cleaning-v001-review-draft.mp4
 Fuel System,High Pressure Fuel Pump,To build,,
 Heating and A/C,A/C Compressor Failure,Video saved,v024,media/ac-compressor-v024-approval.mp4
-Heating and A/C,A/C Condenser,Review draft saved,v001,media/ac-condenser-v001-review-draft.mp4
-Heating and A/C,A/C Small Leak,Review draft saved,v001,media/ac-small-leak-v001-review-draft.mp4
-Heating and A/C,Cabin Air Filter,Review draft saved,v005,media/cabin-air-filter-v005-no-subtitles.mp4
+Heating and A/C,A/C Condenser,To build,,
+Heating and A/C,A/C Small Leak,To build,,
+Heating and A/C,Cabin Air Filter,To build,,
 Hybrid,Hybrid Battery,To build,,
-Ignition,Ignition Coil,Review draft saved,v001,media/ignition-coil-v001-review-draft.mp4
-Ignition,Spark Plug,Review draft saved,v002,media/spark-plug-v002-review-draft.mp4
-Maintenance,Oil and Filter Change,Review draft saved,v002,media/oil-filter-change-v002-review-draft.mp4
+Ignition,Ignition Coil,To build,,
+Ignition,Spark Plug,To build,,
+Maintenance,Oil and Filter Change,To build,,
 Steering,Power Steering Fluid Service,To build,,
 Steering,Power Steering Pump,To build,,
 Steering,Steering Rack Leaks,To build,,
 Steering,Tire Rod Ends,Review draft saved,v005,media/tire-rod-ends-v005-review-draft.mp4
-Suspension,Ball Joint,Review draft saved,v007,media/ball-joint-v007-review-draft.mp4
-Suspension,Coil Spring,Review draft saved,v007,media/coil-spring-v007-review-draft.mp4
-Suspension,Control Arm Bushing,Review draft saved,v001,media/control-arm-bushing-v001-review-draft.mp4
+Suspension,Ball Joint,To build,,
+Suspension,Coil Spring,To build,,
+Suspension,Control Arm Bushing,To build,,
 Suspension,Lower Ball Joint,To build,,
-Suspension,Shock Absorber,Review draft saved,v006,media/shock-absorber-v006-review-draft.mp4
+Suspension,Shock Absorber,To build,,
 Suspension,Suspension Strut Top Bearing,To build,,
-Suspension,Sway Bar,Review draft saved,v001,media/sway-bar-v001-review-draft.mp4
+Suspension,Sway Bar,To build,,
 Tires and Wheels,Nitrogen Tire Inflation,To build,,
-Tires and Wheels,Pressure Related Tire Wear,Review draft saved,v001,media/pressure-related-tire-wear-v001-review-draft.mp4
-Tires and Wheels,Tire Damage,Review draft saved,v001,media/tire-damage-v001-review-draft.mp4
+Tires and Wheels,Pressure Related Tire Wear,To build,,
+Tires and Wheels,Tire Damage,To build,,
 Tires and Wheels,Tire Overview,To build,,
-Tires and Wheels,TPMS Faults,Review draft saved,v001,media/tpms-faults-v001-review-draft.mp4
+Tires and Wheels,TPMS Faults,To build,,
 Tires and Wheels,Two New Tires,To build,,
 Tires and Wheels,Wheel Alignment,Review draft saved,v009,media/wheel-alignment-v009-approval.mp4
-Tires and Wheels,Wheel Balance,Review draft saved,v002,media/wheel-balance-v002-review-draft.mp4
-Tires and Wheels,Wheel Bearing,Review draft saved,v002,media/wheel-bearing-v002-review-draft.mp4
-Transmission,Automatic Transmission,Review draft saved,v001,media/automatic-transmission-v001-review-draft.mp4
-Transmission,Leaking Transmission Pan,Review draft saved,v001,media/leaking-transmission-pan-v001-review-draft.mp4
+Tires and Wheels,Wheel Balance,To build,,
+Tires and Wheels,Wheel Bearing,To build,,
+Transmission,Automatic Transmission,To build,,
+Transmission,Leaking Transmission Pan,To build,,
 Transmission,Transmission Fluid Exchange,Review draft saved,v001,media/transmission-fluid-v001-review-draft.mp4
 Transmission,Transmission Pan Gasket and Filter,To build,,
 Transmission,Transmission Valve Body,To build,,

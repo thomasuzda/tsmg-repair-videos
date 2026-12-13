@@ -1,177 +1,175 @@
 'use strict';
+// One page: every video in catalog-data.js is shown, newest first.
+// Approvals and notes are shared through the notes service, keyed by video id, version and file hash.
 (function () {
-  const data = window.REPAIR_LIBRARY;
-  const byId = new Map(data.videos.map(function (v) { return [v.id, v]; }));
-  const player = document.getElementById('player');
-  const search = document.getElementById('search');
-  const system = document.getElementById('system');
-  const grid = document.getElementById('video-grid');
-  const list = document.getElementById('topic-list');
-  const empty = document.getElementById('empty');
-  const watchSection = document.getElementById('watch-section');
-  const collection = document.querySelector('.collection');
-  let current = null;
-  let watching = false;
-  let view = 'saved';
-  let returnView = 'saved';
-  const approvals = window.REPAIR_APPROVALS;
-  function el(tag, cls, text) {
-    const node = document.createElement(tag);
-    if (cls) node.className = cls;
-    if (text !== undefined) node.textContent = text;
-    return node;
+  const SERVICE = 'https://tsmg-video-notes.theservicema-7423.chatgpt.site/api/';
+  const videos = window.REPAIR_LIBRARY.videos.slice().reverse();
+  const summary = document.getElementById('summary');
+  const loadError = document.getElementById('load-error');
+  const template = document.getElementById('video-template');
+  const decisions = new Map();
+  const cards = [];
+  let loaded = false;
+  let generation = 0;
+
+  const key = v => [v.id || v.videoId, v.version, v.sha256].join(':');
+  const clock = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  const plural = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
+
+  function stateOf(video) {
+    const decision = decisions.get(key(video));
+    const requested = Date.parse(video.review_requested_at || '');
+    // A decision made before a new review was requested belongs to the earlier round.
+    if (decision && !(Date.parse(decision.updatedAt) < requested)) return decision.status;
+    return 'waiting';
   }
-  function time(seconds) { const total = Math.round(seconds); return Math.floor(total / 60) + ':' + String(total % 60).padStart(2, '0'); }
-  function quality(video) { return video.resolution || '1080p'; }
-  function draft(video) { return video.stage === 'review_draft'; }
-  function draftLabel(video) { return video.ready_for_approval === true ? (video.take_label || 'Review version') : 'Draft'; }
-  const remaining = data.topics.filter(function (topic) { return !topic.video_id; }).length;
-  document.querySelector('.sidebar [data-view="saved"] .nav-count').textContent = data.videos.length;
-  document.querySelector('.view-tabs [data-view="saved"] span').textContent = data.videos.length;
-  document.querySelector('.sidebar [data-view="all"] .nav-count').textContent = data.topics.length;
-  document.querySelector('.view-tabs [data-view="all"] span').textContent = data.topics.length;
-  document.querySelector('.view-tabs [data-view="planned"] span').textContent = remaining;
-  document.getElementById('stat-video-count').textContent = String(data.videos.length).padStart(2, '0');
-  document.getElementById('stat-remaining-count').textContent = remaining;
-  function queryMatches(name, category) { return (name + ' ' + category).toLowerCase().includes(search.value.trim().toLowerCase()) && (!system.value || system.value === category); }
-  function openCollection(nextView, clearFilters) {
-    if (clearFilters) { search.value = ''; system.value = ''; }
-    const hash = '#' + (nextView === 'drafts' ? 'drafts' : nextView === 'ready' ? 'ready-for-approval' : nextView === 'needs-work' ? 'needs-work' : nextView === 'all' ? 'topics' : nextView === 'planned' ? 'to-build' : 'saved');
-    if (location.hash === hash) readHash(); else location.hash = hash;
+
+  async function request(path, body) {
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 20000);
+    try {
+      const response = await fetch(SERVICE + path, Object.assign({credentials: 'omit', cache: 'no-store', signal: abort.signal},
+        body && {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)}));
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || (body && !result.saved)) throw Error(result.error || '');
+      return result;
+    } finally { clearTimeout(timer); }
   }
-  data.categories.forEach(function (category) { const option = el('option', '', category); option.value = category; system.appendChild(option); });
-  function renderSaved() {
-    grid.replaceChildren();
-    const shown = data.videos.filter(function (v) { return queryMatches(v.title + ' ' + v.topic, v.category) && (view !== 'ready' || approvals.state(v) === 'ready') && (view !== 'drafts' || approvals.state(v) === 'draft') && (view !== 'needs-work' || approvals.state(v) === 'needs_work'); });
-    if (view === 'ready') shown.reverse();
-    shown.forEach(function (v) {
-      const card = el('a', 'video-card');
-      card.href = '#watch/' + v.id; card.dataset.videoId = v.id;
-      card.setAttribute('aria-label', 'Open ' + v.title + ', ' + time(v.duration) + ', ' + v.version);
-      const imageWrap = el('div', 'card-image'); const image = el('img'); image.src = v.poster; image.alt = ''; image.loading = 'lazy'; image.width = 1280; image.height = 720;
-      imageWrap.append(image, el('span', 'card-duration', time(v.duration)), el('span', 'card-play', '▶'));
-      const copy = el('div', 'card-copy'); const bottom = el('div', 'card-footer'); bottom.append(el('span', 'saved-badge' + (draft(v) ? ' draft-badge' : ''), draft(v) ? draftLabel(v) : 'Video saved'), el('span', '', v.version + ' · ' + quality(v)));
-      const heading = el('div', 'card-heading');
-      const approval = el('span', 'approval-badge', approvals.label(v));
-      approval.dataset.state = approvals.error ? 'unavailable' : approvals.state(v);
-      heading.append(el('h3', '', v.title), approval);
-      card.dataset.reviewState = approvals.state(v);
-      card.setAttribute('aria-label', 'Open ' + v.title + ', ' + approvals.label(v) + ', ' + time(v.duration) + ', ' + v.version);
-      copy.append(el('div', 'card-category', v.category), heading, bottom); card.append(imageWrap, copy);
-      grid.append(card);
-    });
-    return shown.length;
+
+  function paint() {
+    const counts = {approved: 0, needs_work: 0, waiting: 0};
+    cards.forEach(card => { counts[stateOf(card.video)]++; card.paint(); });
+    const parts = [];
+    if (counts.waiting) parts.push(plural(counts.waiting, 'video') + ' ready for approval');
+    if (counts.approved) parts.push(counts.approved + ' approved');
+    if (counts.needs_work) parts.push(counts.needs_work + (counts.needs_work === 1 ? ' needs work' : ' need work'));
+    summary.textContent = loaded ? parts.join(' · ') : plural(videos.length, 'video');
   }
-  function renderTopics() {
-    list.replaceChildren();
-    const shown = data.topics.filter(function (t) { return queryMatches(t.name, t.category) && (view !== 'planned' || !t.video_id); });
-    data.categories.forEach(function (category) {
-      const items = shown.filter(function (t) { return t.category === category; });
-      if (!items.length) return;
-      const details = el('details', 'topic-group'); details.open = !!search.value.trim() || !!system.value || category === 'Brakes';
-      const summary = el('summary'); summary.append(el('span', '', category), el('span', 'group-count', String(items.length))); details.append(summary);
-      items.forEach(function (t) {
-        const row = el('div', 'topic-row'); row.dataset.topicId = t.id;
-        row.append(el('span', '', t.name));
-        if (t.video_id) {
-          const button = el('a', 'topic-watch', 'Watch video ↗'); button.href = '#watch/' + t.video_id;
-          button.setAttribute('aria-label', 'Watch ' + byId.get(t.video_id).title);
-          row.append(button);
-        } else { row.append(el('span', 'topic-status' + (t.status === 'Name pending' ? ' pending' : ''), t.status)); }
-        details.append(row);
-      });
-      list.append(details);
-    });
-    return shown.length;
-  }
-  function render() {
-    const saved = ['saved','ready','needs-work','drafts'].includes(view);
-    document.querySelectorAll('[data-view=ready] .nav-count,[data-view=ready] span:not(.nav-icon)').forEach(node => {node.textContent = approvals.loaded ? data.videos.filter(v => approvals.state(v) === 'ready').length : '—';});
-    document.querySelectorAll('[data-view=needs-work] span').forEach(node => {node.textContent = approvals.loaded ? data.videos.filter(v => approvals.state(v) === 'needs_work').length : '—';});
-    document.querySelectorAll('[data-view=drafts] .nav-count,[data-view=drafts] span:not(.nav-icon)').forEach(node => {node.textContent = approvals.loaded ? data.videos.filter(v => approvals.state(v) === 'draft').length : '—';});
-    const loadStatus = document.getElementById('review-load');
-    loadStatus.hidden = !saved || (approvals.loaded && !approvals.error);
-    document.getElementById('review-load-message').textContent = approvals.error || 'Loading approval status…';
-    loadStatus.querySelector('button').hidden = !approvals.error;
-    grid.hidden = !saved; list.hidden = saved;
-    watchSection.hidden = !watching;
-    collection.hidden = watching;
-    document.querySelector('.page-header').hidden = watching;
-    document.querySelector('.stats').hidden = watching;
-    document.body.dataset.screen = watching ? 'player' : 'gallery';
-    document.getElementById('collection-title').textContent = view === 'ready' ? 'Ready for approval' : view === 'drafts' ? 'Drafts' : view === 'needs-work' ? 'Needs work' : saved ? 'Saved videos' : view === 'all' ? 'The full build list' : 'Next explainers to build';
-    document.querySelectorAll('[data-view]').forEach(function (b) { const active = b.dataset.view === view; b.classList.toggle('active', active); b.setAttribute('aria-pressed', String(active)); });
-    const count = saved ? renderSaved() : renderTopics();
-    empty.hidden = count > 0 || (saved && !approvals.loaded);
-    empty.querySelector('h3').textContent = view === 'ready' && !search.value && !system.value ? 'All caught up' : view === 'needs-work' && !search.value && !system.value ? 'No videos flagged' : 'No matching results';
-    empty.querySelector('p').textContent = view === 'ready' && !search.value && !system.value ? 'New review versions will appear here when they are ready.' : 'Try another part name or look through the full build list.';
-    document.getElementById('result-count').textContent = count + (view === 'drafts' ? ' draft' + (count === 1 ? '' : 's') : view === 'ready' ? ' video' + (count === 1 ? '' : 's') + ' ready for approval' : view === 'needs-work' ? ' video' + (count === 1 ? '' : 's') + ' needing work' : saved ? ' saved video' + (count === 1 ? '' : 's') : ' topic' + (count === 1 ? '' : 's'));
-    if (saved && !approvals.loaded) document.getElementById('result-count').textContent = approvals.error ? 'Approval status unavailable' : 'Loading approval status…';
-    document.getElementById('clear-filters').hidden = !search.value && !system.value;
-    document.getElementById('pending-name').hidden = saved || !data.topics.some(function (t) { return t.status === 'Name pending' && queryMatches(t.name, t.category); });
-    if (!watching) player.pause();
-  }
-  function selectVideo(id) {
-    const video = byId.get(id); if (!video) return;
-    if (!current || id !== current.id) {
-      player.pause(); current = video; player.poster = current.poster;
-      player.preload = 'metadata';
-      const source = el('source'); source.src = current.file; source.type = 'video/mp4';
-      player.replaceChildren(source);
-      if (current.captions) {
-        const track = el('track'); track.kind = 'captions'; track.srclang = 'en'; track.label = 'English'; track.src = current.captions;
-        player.append(track);
-      }
-      player.load();
+
+  async function refresh() {
+    if (cards.some(card => card.saving)) return;
+    const token = ++generation;
+    try {
+      const result = await request('reviews');
+      if (token !== generation) return;
+      decisions.clear();
+      result.reviews.forEach(r => decisions.set(key({id: r.videoId, version: r.version, sha256: r.sha256}), r));
+      loaded = true; loadError.hidden = true;
+    } catch (error) {
+      if (token !== generation) return;
+      loadError.hidden = false;
     }
-    player.setAttribute('aria-label', current.title + ' video');
-    document.getElementById('watch-title').textContent = current.title;
-    document.getElementById('watch-category').textContent = current.category.toUpperCase();
-    document.getElementById('watch-time').textContent = time(current.duration);
-    document.getElementById('watch-version').textContent = current.version;
-    document.getElementById('watch-quality').textContent = quality(current);
-    document.getElementById('watch-format').textContent = (draft(current) ? draftLabel(current) : 'Saved copy') + ' · ' + quality(current);
-    document.getElementById('watch-description').textContent = current.description;
-    document.getElementById('download-video').href = current.file;
-    document.getElementById('download-captions').hidden = !current.captions;
-    if (current.captions) document.getElementById('download-captions').href = current.captions;
-    else document.getElementById('download-captions').removeAttribute('href');
-    document.getElementById('file-note').textContent = (draft(current) ? draftLabel(current) : 'Saved copy') + ' · MP4 · ' + (current.bytes / 1000000).toFixed(1) + ' MB';
-    document.getElementById('video-error').hidden = true;
-    if (!watching) returnView = view;
-    watching = true; view = returnView;
-    const back = document.querySelector('.back-to-videos'); back.href = returnView === 'drafts' ? '#drafts' : returnView === 'ready' ? '#ready-for-approval' : returnView === 'needs-work' ? '#needs-work' : '#saved'; back.textContent = returnView === 'drafts' ? '← Drafts' : returnView === 'ready' ? '← Ready for approval' : returnView === 'needs-work' ? '← Needs work' : '← Saved videos';
-    render();
-    window.dispatchEvent(new CustomEvent('repair-video-selected', {detail: current}));
+    paint();
   }
-  document.querySelectorAll('[data-view]').forEach(function (b) { b.addEventListener('click', function () { openCollection(b.dataset.view, false); }); });
-  document.querySelector('.brand').addEventListener('click', function (event) { event.preventDefault(); openCollection('saved', true); });
-  search.addEventListener('input', render); system.addEventListener('change', render);
-  document.getElementById('clear-filters').addEventListener('click', function () { search.value = ''; system.value = ''; render(); search.focus(); });
-  document.getElementById('show-all').addEventListener('click', function () { system.value = ''; openCollection('all', false); });
-  player.addEventListener('error', function () { if (watching) document.getElementById('video-error').hidden = false; });
-  player.addEventListener('loadedmetadata', function () { document.getElementById('video-error').hidden = true; });
-  function readHash() {
-    const pieces = location.hash.slice(1).split('/');
-    const id = pieces[1];
-    if ((pieces[0] === 'watch' || pieces[0] === 'saved') && id && byId.has(id)) {
-      selectVideo(id);
-    } else {
-      watching = false;
-      window.dispatchEvent(new CustomEvent('repair-video-cleared'));
-      if (current) {
-        player.pause(); player.replaceChildren(); player.removeAttribute('src'); player.removeAttribute('poster');
-        player.preload = 'none'; player.load(); current = null;
-      }
-      view = pieces[0] === 'drafts' ? 'drafts' : pieces[0] === 'ready-for-approval' ? 'ready' : pieces[0] === 'needs-work' ? 'needs-work' : pieces[0] === 'topics' ? 'all' : pieces[0] === 'to-build' ? 'planned' : 'saved';
-      if (pieces[0] === 'watch') history.replaceState(null, '', '#saved');
-      render();
+
+  function build(video) {
+    const root = template.content.firstElementChild.cloneNode(true);
+    const $ = selector => root.querySelector(selector);
+    const player = $('video'), status = $('.status'), message = $('.message');
+    const approve = $('.approve'), needsWork = $('.needs-work');
+    const toggle = $('.notes-toggle'), notes = $('.notes'), list = $('.note-list'), older = $('.older'), form = $('form');
+    const card = {video, root, player, saving: false};
+    const retries = {};
+    let cursor = null, pendingNote = null;
+
+    root.id = 'video-' + video.id;
+    player.src = video.file; player.poster = video.poster;
+    player.setAttribute('aria-label', video.title + ' video');
+    $('h2').textContent = video.title;
+    $('.meta').textContent = clock(Math.round(video.duration)) + ' · ' + video.resolution + ' · ' + video.version;
+    const download = $('.download'); download.href = video.file; download.setAttribute('aria-label', 'Download ' + video.title);
+    [approve, needsWork, toggle].forEach(b => b.setAttribute('aria-label', b.textContent + ', ' + video.title));
+
+    function tell(text, isError) { message.textContent = text; message.classList.toggle('error', !!isError); }
+
+    card.paint = function () {
+      const state = stateOf(video);
+      status.hidden = !loaded; status.dataset.state = state;
+      status.textContent = state === 'approved' ? 'Approved' : state === 'needs_work' ? 'Needs work' : 'Not approved yet';
+      approve.disabled = !loaded || card.saving || state === 'approved';
+      needsWork.disabled = !loaded || card.saving;
+      approve.setAttribute('aria-pressed', String(state === 'approved'));
+      needsWork.setAttribute('aria-pressed', String(state === 'needs_work'));
+    };
+
+    async function decide(next) {
+      if (next === 'needs_work') openNotes(true);
+      if (card.saving || stateOf(video) === next) return;
+      card.saving = true; generation++; tell('Saving…'); card.paint();
+      // Reusing the same id on a retry keeps the service from recording it twice.
+      retries[next] = retries[next] || {id: crypto.randomUUID(), videoId: video.id, version: video.version, sha256: video.sha256, status: next};
+      try {
+        const result = await request('reviews', retries[next]);
+        decisions.set(key(video), result.review); retries[next] = null;
+        tell(next === 'needs_work' ? 'Marked as needs work. Add a note below about what to change.' : '');
+      } catch (error) { tell(error.name !== 'AbortError' && error.message && error.name === 'Error' ? error.message : 'That didn’t save. Try again.', true); }
+      card.saving = false; paint();
     }
-    window.scrollTo({ top: 0, behavior: 'auto' });
-    if (watching) document.getElementById('watch-title').focus({ preventScroll: true });
+
+    function noteRow(note) {
+      const row = document.createElement('li'), head = document.createElement('div'), text = document.createElement('p'), name = document.createElement('strong');
+      row.dataset.id = note.id; head.className = 'note-head'; name.textContent = note.author || 'Guest';
+      head.append(name, ' · ' + new Date(note.createdAt).toLocaleDateString(undefined, {month: 'short', day: 'numeric'}));
+      if (note.version !== video.version) head.append(' · about ' + note.version);
+      else if (note.videoTime !== null) {
+        const seek = document.createElement('button'); seek.type = 'button'; seek.textContent = clock(note.videoTime);
+        seek.setAttribute('aria-label', 'Play from ' + clock(note.videoTime));
+        seek.addEventListener('click', () => { player.currentTime = note.videoTime; player.play(); });
+        head.append(' · ', seek);
+      }
+      text.textContent = note.text; row.append(head, text); return row;
+    }
+
+    async function loadNotes(more) {
+      try {
+        const result = await request('notes?video=' + encodeURIComponent(video.id) + (more && cursor ? '&before=' + encodeURIComponent(cursor) : ''));
+        if (!more) list.replaceChildren();
+        const seen = new Set([...list.children].map(row => row.dataset.id));
+        result.notes.forEach(note => { if (!seen.has(note.id)) list.append(noteRow(note)); });
+        cursor = result.next; older.hidden = !cursor;
+      } catch (error) { tell('Notes didn’t load. Close and reopen Notes to try again.', true); }
+    }
+
+    function paintStamp() { form.querySelector('.stamp span').textContent = 'Link to ' + clock(player.currentTime) + ' in the video'; }
+    function openNotes(focus) {
+      if (notes.hidden) { notes.hidden = false; toggle.setAttribute('aria-expanded', 'true'); form.stamp.checked = player.currentTime > 0; paintStamp(); loadNotes(false); }
+      if (focus) form.text.focus();
+    }
+
+    approve.addEventListener('click', () => decide('approved'));
+    needsWork.addEventListener('click', () => decide('needs_work'));
+    toggle.addEventListener('click', () => {
+      if (notes.hidden) openNotes(false);
+      else { notes.hidden = true; toggle.setAttribute('aria-expanded', 'false'); if (message.classList.contains('error')) tell(''); }
+    });
+    older.addEventListener('click', () => loadNotes(true));
+    form.addEventListener('input', () => { pendingNote = null; });
+    player.addEventListener('timeupdate', () => { if (!notes.hidden) paintStamp(); });
+    player.addEventListener('play', () => cards.forEach(other => { if (other !== card) other.player.pause(); }));
+    player.addEventListener('error', () => tell('This video didn’t load. Reload the page, or use Download.', true));
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (!form.text.value.trim()) return;
+      const save = form.querySelector('.save'); save.disabled = true; tell('Saving…');
+      pendingNote = pendingNote || {id: crypto.randomUUID(), videoId: video.id, version: video.version, author: form.author.value.trim(), text: form.text.value.trim(),
+        videoTime: form.stamp.checked ? Math.round(Math.min(player.currentTime, video.duration) * 100) / 100 : null};
+      try { await request('notes', pendingNote); pendingNote = null; form.text.value = ''; tell('Note saved.'); await loadNotes(false); }
+      catch (error) { tell('Your note didn’t save. Try again.', true); }
+      save.disabled = false;
+    });
+    return card;
   }
-  window.addEventListener('hashchange', readHash);
-  window.addEventListener('repair-review-changed', function () {render(); if (current) document.getElementById('watch-format').textContent = (draft(current) ? draftLabel(current) : 'Saved copy') + ' · ' + quality(current);});
-  readHash();
-  console.log('Repair library ready: ' + data.videos.length + ' saved videos, ' + data.topics.length + ' entries, ' + data.categories.length + ' systems.');
+
+  videos.forEach(video => { const card = build(video); cards.push(card); document.getElementById('videos').append(card.root); });
+  // Links shared from the old site (#watch/brake-system) still land on the right video.
+  function followLink() {
+    const match = location.hash.match(/^#(?:watch|saved)\/(.+)$/);
+    const target = match && document.getElementById('video-' + match[1]);
+    if (target) target.scrollIntoView();
+  }
+  document.getElementById('retry').addEventListener('click', refresh);
+  window.addEventListener('hashchange', followLink);
+  window.addEventListener('focus', refresh);
+  setInterval(() => { if (!document.hidden) refresh(); }, 60000);
+  paint(); followLink(); refresh();
 })();
